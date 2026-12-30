@@ -163,12 +163,12 @@ export default async function FabricantChechiaPage() {
             <div className="split-hero-art">
               <span className="ring" />
               <Image
-                src="/images/factory/atelier-chechias.webp"
-                width={420}
-                height={420}
-                alt="Atelier de fabrication de chéchias AL MUMAYIZ en Égypte"
-                priority
-                style={{ borderRadius: "12px", objectFit: "cover", width: "100%", height: "auto" }}
+                src="/images/factory/atelier-al-mumayyiz.webp"
+                fill
+                sizes="(max-width: 780px) calc(100vw - 28px), (max-width: 1220px) 45vw, 504px"
+                alt={copy.factory.imageAlt}
+                preload
+                style={{ objectFit: "cover", objectPosition: "center 75%" }}
               />
               <span className="made-badge">✓ Made in Egypt</span>
             </div>
@@ -306,12 +306,12 @@ export default async function FabricantChechiaPage() {
 
         {/* ── Produits visuels ── */}
         <section className="reassurance-dark">
-          <div className="page-shell" style={{ textAlign: "center", padding: "var(--space-xl) 0" }}>
-            <p className="eyebrow" style={{ marginBottom: "var(--space-m)" }}>Modèles disponibles</p>
-            <div style={{ display: "flex", gap: "var(--space-m)", justifyContent: "center", flexWrap: "wrap" }}>
-              <Image src="/images/products/beige.webp" width={108} height={108} alt="Chéchia beige fabrication AL MUMAYIZ" />
-              <Image src="/images/products/olive.webp" width={108} height={108} alt="Chéchia olive fabrication AL MUMAYIZ" />
-              <Image src="/images/products/black.webp" width={108} height={108} alt="Chéchia noire fabrication AL MUMAYIZ" />
+          <div className="page-shell" style={{ textAlign: "center", padding: "var(--space-xl, 48px) 0" }}>
+            <p className="eyebrow" style={{ marginBottom: "var(--space-m, 16px)" }}>Modèles disponibles</p>
+            <div style={{ display: "flex", gap: "var(--space-m, 16px)", justifyContent: "center", flexWrap: "wrap" }}>
+              <Image src="/images/products/chechia-bandeau-beige-noir.webp" width={108} height={108} alt="Chéchia beige fabrication AL MUMAYIZ" />
+              <Image src="/images/products/chechia-bandeau-olive-anthracite.webp" width={108} height={108} alt="Chéchia olive fabrication AL MUMAYIZ" />
+              <Image src="/images/products/chechia-bandeau-noir-uni.webp" width={108} height={108} alt="Chéchia noire fabrication AL MUMAYIZ" />
             </div>
           </div>
         </section>
