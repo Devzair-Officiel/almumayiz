@@ -55,7 +55,7 @@ export async function createAdminSession() {
 }
 
 export async function deleteAdminSession() {
-  (await cookies()).delete(COOKIE_NAME);
+  (await cookies()).delete({ name: COOKIE_NAME, path: "/admin" });
 }
 
 export async function isAdminAuthenticated() {
