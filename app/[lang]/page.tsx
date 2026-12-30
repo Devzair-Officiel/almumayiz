@@ -7,12 +7,24 @@ const QuoteForm = dynamic(() => import("@/components/quote-form").then((m) => ({
 import { ProductGallery } from "@/components/product-gallery";
 import { getDictionary, isLocale, type Dictionary, type Locale } from "@/lib/i18n";
 import { getProductAlt, products, type ProductSlug } from "@/lib/products";
+import { getSiteUrl } from "@/lib/site-url";
 
 const HERO_SLUGS: ProductSlug[] = [
   "chechia-bandeau-beige-noir",
   "chechia-bandeau-bleu-marine",
   "chechia-bandeau-olive-anthracite",
   "chechia-bandeau-blanc-noir",
+];
+
+// "/" redirige vers "/fr" : seule cette page porte l'identité du site pour Google.
+const siteIdentity = {
+  name: "AL-MUMAYYIZ",
+  alternateName: ["AL MUMAYIZ", "Al-Mumayiz", "Almumayyiz", "Almumayiz", "AL-MUMAYYIZ Chéchia", "المميز"],
+  url: `${getSiteUrl()}/`,
+};
+const jsonLd = [
+  { "@context": "https://schema.org", "@type": "WebSite", ...siteIdentity },
+  { "@context": "https://schema.org", "@type": "Organization", ...siteIdentity },
 ];
 
 function Hero({ copy }: { copy: Dictionary }) {
@@ -104,5 +116,5 @@ export default async function HomePage({ params }: { params: Promise<{ lang: str
   const { lang } = await params;
   if (!isLocale(lang)) notFound();
   const copy = await getDictionary(lang);
-  return <><SiteHeader locale={lang} copy={copy} /><main><Hero copy={copy} /><section className="markets"><div className="page-shell"><p>{copy.markets.title}</p><div>{copy.markets.items.map((market) => <span key={market}>{market}</span>)}</div></div></section><Products copy={copy} /><Why copy={copy} /><Factory copy={copy} /><section className="seo-block"><div className="page-shell"><h2>{copy.seo.title}</h2><p>{copy.seo.body}</p></div></section><Contact locale={lang} copy={copy} /><Faq copy={copy} /></main><SiteFooter locale={lang} copy={copy} /></>;
+  return <><SiteHeader locale={lang} copy={copy} /><main><Hero copy={copy} /><section className="markets"><div className="page-shell"><p>{copy.markets.title}</p><div>{copy.markets.items.map((market) => <span key={market}>{market}</span>)}</div></div></section><Products copy={copy} /><Why copy={copy} /><Factory copy={copy} /><section className="seo-block"><div className="page-shell"><h2>{copy.seo.title}</h2><p>{copy.seo.body}</p></div></section><Contact locale={lang} copy={copy} /><Faq copy={copy} /></main><SiteFooter locale={lang} copy={copy} />{lang === "fr" && jsonLd.map((item) => <script key={item["@type"]} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(item).replace(/</g, "\\u003c") }} />)}</>;
 }

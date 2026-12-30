@@ -20,7 +20,7 @@ export async function generateMetadata({ params }: LocaleLayoutProps): Promise<M
     description: metadata.description,
     metadataBase: new URL(getSiteUrl()),
     alternates: { canonical: `/${lang}`, languages: { fr: "/fr", en: "/en", ar: "/ar", "x-default": "/fr" } },
-    openGraph: { title: metadata.title, description: metadata.description, type: "website", images: ["/images/brand/og-default.jpg"] },
+    openGraph: { title: metadata.title, description: metadata.description, type: "website", siteName: "AL-MUMAYYIZ", images: ["/images/brand/og-default.jpg"] },
   };
 }
 
