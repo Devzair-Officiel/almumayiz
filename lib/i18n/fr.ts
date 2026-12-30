@@ -3,14 +3,14 @@ import type { Dictionary } from "./types";
 const fr: Dictionary = {
   localeName: "Français", direction: "ltr",
   metadata: {
-    title: "Chéchia en gros | Fabricant AL MUMAYIZ",
-    description: "Fabricant et grossiste de chéchias pour homme en Égypte. Prix d'usine et export international.",
+    title: "AL-MUMAYYIZ Chéchia : grossiste et fabricant en Égypte",
+    description: "Chéchias pour homme en gros, fabriquées en Égypte par AL-MUMAYYIZ (Al Mumayiz). Prix d'usine et expédition à l'international.",
   },
   nav: { products: "Produits", factory: "Notre usine", why: "Pourquoi nous", faq: "FAQ", blog: "Blog", quote: "Demander un devis", about: "À propos" },
   topbar: "Commande minimum 100 pièces · Production en usine — Égypte",
   hero: {
     eyebrow: "Grossiste & fabricant de chéchias", before: "La chéchia ", accent: "en gros", after: ", directement de notre usine.",
-    body: "AL MUMAYIZ fabrique et exporte des chéchias pour homme en grande quantité depuis l'Égypte. Qualité artisanale, capacité élevée et prix d'usine pour les professionnels.",
+    body: "AL-MUMAYYIZ fabrique et exporte des chéchias pour homme en grande quantité depuis l'Égypte. Qualité artisanale, capacité élevée et prix d'usine pour les professionnels.",
     quote: "Demander un devis en gros", whatsapp: "Discuter sur WhatsApp",
   },
   stats: [{ value: "20K+", label: "pièces / mois" }, { value: "100", label: "commande minimum" }, { value: "10", label: "pays livrés" }],
@@ -44,7 +44,7 @@ const fr: Dictionary = {
     alts: { bandeau: "Chéchia homme à bandeau, coloris {name}", crochet: "Chéchia homme au crochet, coloris {name}" },
   },
   why: {
-    eyebrow: "Pourquoi AL MUMAYIZ", title: "Le partenaire de votre approvisionnement",
+    eyebrow: "Pourquoi AL-MUMAYYIZ", title: "Le partenaire de votre approvisionnement",
     items: [
       { title: "Capacité de production", body: "Une usine intégrée capable de produire en grands volumes et de tenir vos délais." },
       { title: "Prix d'usine", body: "Fabricant direct, sans intermédiaire, pour optimiser vos marges B2B." },
@@ -54,10 +54,10 @@ const fr: Dictionary = {
     ],
   },
   factory: {
-    eyebrow: "Notre usine", title: "AL MUMAYIZ, fabriqué en Égypte", imageAlt: "Trois chéchias au crochet sur une table d'atelier", body: "Notre usine maîtrise toute la chaîne, du fil à la chéchia finie. Tricotage, broderie, contrôle qualité et conditionnement sont réunis sous un même toit.",
+    eyebrow: "Notre usine", title: "AL-MUMAYYIZ, fabriqué en Égypte", imageAlt: "Trois chéchias au crochet sur une table d'atelier", body: "Notre usine maîtrise toute la chaîne, du fil à la chéchia finie. Tricotage, broderie, contrôle qualité et conditionnement sont réunis sous un même toit.",
     stats: [{ value: "20K+", label: "pièces / mois" }, { value: "15+", label: "ans de savoir-faire" }, { value: "30+", label: "collaborateurs" }, { value: "10", label: "pays exportés" }],
   },
-  seo: { title: "Votre grossiste en chéchia de confiance", body: "AL MUMAYIZ fournit boutiques, importateurs et distributeurs en chéchias homme tricotées. En tant que fabricant direct, nous garantissons qualité, capacité et régularité sur chaque commande en gros." },
+  seo: { title: "Votre grossiste en chéchia de confiance", body: "AL-MUMAYYIZ fournit boutiques, importateurs et distributeurs en chéchias homme tricotées. En tant que fabricant direct, nous garantissons qualité, capacité et régularité sur chaque commande en gros." },
   form: {
     title: "Demandez votre devis en gros", body: "Indiquez les modèles et quantités recherchés. Notre équipe étudiera votre demande.", response: "Réponse sous 24 à 48 h", direct: "Vous préférez parler directement ?", directBody: "Écrivez-nous sur WhatsApp pour une réponse rapide.", whatsapp: "Ouvrir WhatsApp",
     fields: { name: "Nom complet", company: "Société", country: "Pays", email: "E-mail", phone: "Téléphone / WhatsApp", product: "Modèle(s) souhaité(s)", quantity: "Quantité estimée", message: "Votre message" },
@@ -73,8 +73,8 @@ const fr: Dictionary = {
   ] },
   footer: { tagline: "Fabricant & grossiste de chéchias, basé en Égypte.", rights: "Tous droits réservés.", legal: "Mentions légales", privacy: "Confidentialité" },
   about: {
-    eyebrow: "À propos d'AL MUMAYIZ", title: "Le spécialiste de la chéchia en gros",
-    sub: "AL MUMAYIZ est un fabricant et grossiste de chéchias pour homme, basé en Égypte. Nous fournissons grossistes, détaillants et distributeurs partout dans le monde, directement depuis notre usine.",
+    eyebrow: "À propos d'AL-MUMAYYIZ", title: "Le spécialiste de la chéchia en gros",
+    sub: "AL-MUMAYYIZ est un fabricant et grossiste de chéchias pour homme, basé en Égypte. Nous fournissons grossistes, détaillants et distributeurs partout dans le monde, directement depuis notre usine.",
     storyEyebrow: "Notre histoire", storyTitle: "Du fil à la chéchia, sous un même toit",
     storyP1: "Spécialisés dans la chéchia depuis nos débuts, nous avons bâti une usine intégrée en Égypte qui maîtrise chaque étape : tricotage, broderie, contrôle qualité et conditionnement.",
     storyP2: "Cette maîtrise complète nous permet d'offrir des prix d'usine, une qualité constante et une capacité de production adaptée aux commandes en gros, du premier carton jusqu'au conteneur.",

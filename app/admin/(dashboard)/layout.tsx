@@ -12,7 +12,7 @@ export default async function AdminDashboardLayout({ children }: { children: Rea
         <Link href="/admin" className="admin-brand">
           <span className="admin-brand-mark">AM</span>
           <span>
-            <strong>AL MUMAYIZ</strong>
+            <strong>AL-MUMAYYIZ</strong>
             <small>Studio éditorial</small>
           </span>
         </Link>

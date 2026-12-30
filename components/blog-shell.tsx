@@ -12,7 +12,7 @@ export function BlogHeader({ locale }: { locale: Locale }) {
           src="/images/brand/wordmark.webp"
           width={661}
           height={134}
-          alt="AL MUMAYIZ"
+          alt="AL-MUMAYYIZ"
           loading="eager"
         />
       </Link>
@@ -29,7 +29,7 @@ export function BlogFooter({ locale }: { locale: Locale }) {
   return (
     <footer className="blog-footer">
       <div className="page-shell">
-        <span>© {new Date().getFullYear()} AL MUMAYIZ</span>
+        <span>© {new Date().getFullYear()} AL-MUMAYYIZ</span>
         <div>
           <Link href={`/${locale}/mentions-legales`}>
             {locale === "fr" ? "Mentions légales" : locale === "en" ? "Legal notice" : "الإشعار القانوني"}
@@ -65,7 +65,7 @@ export function ArticleCard({
       <Link href={articleUrl} className="article-card-image">
         {article.coverImage
           ? <Image src={article.coverImage} fill sizes="(max-width: 780px) 100vw, 40vw" alt={article.title} />
-          : <span>AL MUMAYIZ</span>
+          : <span>AL-MUMAYYIZ</span>
         }
       </Link>
       <div className="article-card-body">

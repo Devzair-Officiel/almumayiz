@@ -256,7 +256,7 @@ export function ArticleEditor({ action, article }: { action: ArticleAction; arti
       </div>
 
       <div className="admin-form-grid">
-        <label><span>Auteur</span><input name="author" defaultValue={article?.author ?? "AL MUMAYIZ"} required /></label>
+        <label><span>Auteur</span><input name="author" defaultValue={article?.author ?? "AL-MUMAYYIZ"} required /></label>
         <label><span>Date de publication</span><input name="publishedAt" type="datetime-local" defaultValue={date} /></label>
       </div>
 

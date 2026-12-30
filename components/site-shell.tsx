@@ -12,8 +12,8 @@ export function SiteHeader({ locale, copy }: { locale: Locale; copy: Dictionary 
     <>
       <div className="topbar"><span>{copy.topbar}</span><a href={WHATSAPP_URL} target="_blank" rel="noreferrer">WhatsApp ↗</a></div>
       <header className="site-header">
-        <Link href={`/${locale}`} aria-label="AL MUMAYIZ" className="brand-link">
-          <Image src="/images/brand/wordmark.webp" width={661} height={134} alt="AL MUMAYIZ" priority sizes="(max-width: 780px) 145px, 176px" />
+        <Link href={`/${locale}`} aria-label="AL-MUMAYYIZ" className="brand-link">
+          <Image src="/images/brand/wordmark.webp" width={661} height={134} alt="AL-MUMAYYIZ" priority sizes="(max-width: 780px) 145px, 176px" />
         </Link>
         <nav className="desktop-nav" aria-label="Navigation principale">
           <Link href={`/${locale}`}>{locale === "ar" ? "الرئيسية" : locale === "en" ? "Home" : "Accueil"}</Link>
@@ -41,7 +41,7 @@ export function SiteFooter({ locale, copy }: { locale: Locale; copy: Dictionary 
     <footer>
       <div className="page-shell footer-main">
         <div>
-          <Image src="/images/brand/wordmark-cream.webp" width={661} height={134} alt="AL MUMAYIZ" />
+          <Image src="/images/brand/wordmark-cream.webp" width={661} height={134} alt="AL-MUMAYYIZ" />
           <p>{copy.footer.tagline}</p>
           <div className="footer-made-badge">★ Made in Egypt</div>
         </div>
@@ -71,7 +71,7 @@ export function SiteFooter({ locale, copy }: { locale: Locale; copy: Dictionary 
           <LanguageLinks locale={locale} />
         </div>
       </div>
-      <div className="page-shell footer-bottom"><span>© {new Date().getFullYear()} AL MUMAYIZ. {copy.footer.rights}</span><a href="https://devzair.com" target="_blank" rel="noreferrer">devzair</a></div>
+      <div className="page-shell footer-bottom"><span>© {new Date().getFullYear()} AL-MUMAYYIZ. {copy.footer.rights}</span><a href="https://devzair.com" target="_blank" rel="noreferrer">devzair</a></div>
     </footer>
   );
 }

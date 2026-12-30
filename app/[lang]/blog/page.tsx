@@ -14,7 +14,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
   const siteUrl = getSiteUrl();
   const t = blogCopy[lang];
   return {
-    title: `${t.blog} | AL MUMAYIZ`,
+    title: `${t.blog} | AL-MUMAYYIZ`,
     description: t.intro,
     alternates: {
       canonical: `${siteUrl}/${lang}/blog`,
@@ -26,11 +26,11 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
       },
     },
     openGraph: {
-      title: `${t.blog} | AL MUMAYIZ`,
+      title: `${t.blog} | AL-MUMAYYIZ`,
       description: t.intro,
       type: "website",
       url: `${siteUrl}/${lang}/blog`,
-      images: [{ url: `${siteUrl}/images/brand/og-default.jpg`, alt: "AL MUMAYIZ" }],
+      images: [{ url: `${siteUrl}/images/brand/og-default.jpg`, alt: "AL-MUMAYYIZ" }],
     },
   };
 }
@@ -47,7 +47,7 @@ export default async function BlogPage({ params }: { params: Promise<{ lang: str
       <main>
         <section className="blog-hero">
           <div className="page-shell">
-            <p className="eyebrow">AL MUMAYIZ · {t.blog}</p>
+            <p className="eyebrow">AL-MUMAYYIZ · {t.blog}</p>
             <h1>{t.title}</h1>
             <p>{t.intro}</p>
           </div>
