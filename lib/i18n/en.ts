@@ -3,13 +3,17 @@ import type { Dictionary } from "./types";
 const en: Dictionary = {
   localeName: "English", direction: "ltr",
   metadata: { title: "AL-MUMAYYIZ Chechia: Wholesaler and Manufacturer in Egypt", description: "Men's chechia manufacturer and wholesaler in Egypt. Factory prices and worldwide export." },
-  nav: { products: "Products", factory: "Our factory", why: "Why us", faq: "FAQ", blog: "Blog", quote: "Request a quote", about: "About" },
-  topbar: "Minimum order 100 pieces · Factory production — Egypt",
-  hero: { eyebrow: "Chechia wholesaler & manufacturer", before: "Wholesale ", accent: "chechia", after: ", straight from our factory.", body: "AL-MUMAYYIZ manufactures and exports men's chechia caps in large quantities from Egypt. Craft quality, high capacity and factory prices for professionals.", quote: "Request a wholesale quote", whatsapp: "Chat on WhatsApp" },
-  stats: [{ value: "20K+", label: "pieces / month" }, { value: "100", label: "minimum order" }, { value: "10", label: "countries supplied" }],
+  nav: {
+    home: "Home", collection: "Collection", wholesale: "Wholesale prices", retail: "Retail", blog: "Blog", quote: "Request a quote", about: "About",
+    menu: "Main menu", openMenu: "Open menu", closeMenu: "Close menu", quickActions: "Quick actions", barWholesale: "Wholesale", barRetail: "Retail",
+  },
+  topbar: ["Stock in France and Egypt", "Wholesale from 50 pieces", "Retail in France from 1 piece", "Quote within 24–48 hours"],
+  hero: { eyebrow: "Chechia wholesaler & manufacturer", before: "Wholesale ", accent: "chechia", after: ", straight from our factory.", body: "AL-MUMAYYIZ manufactures and exports men's chechia caps in large quantities from Egypt. Craft quality, high capacity and factory prices for professionals. Stock in France and Egypt, retail sales in France.",
+    wholesale: "Wholesale prices", retail: "Buy retail", priceLine: "Wholesale from {wholesaleFrom} · retail from {retailFrom} per piece, VAT included", quote: "Request a wholesale quote", whatsapp: "Chat on WhatsApp" },
+  stats: [{ value: "20K+", label: "pieces per month" }, { value: "50", label: "pieces minimum for wholesale" }, { value: "15+", label: "years of expertise" }, { value: "10", label: "countries supplied" }],
   markets: { title: "We supply professionals worldwide", items: ["France & Europe", "Maghreb", "Middle East & Gulf", "Africa", "Worldwide"] },
   products: {
-    eyebrow: "Our range", title: "Wholesale knitted chechia", body: "Men's cotton-knit styles with embroidered finishes, available in several colours, sizes and quantities.", minimum: "Minimum order: 100 pieces per style.",
+    eyebrow: "Our range", title: "Wholesale knitted chechia",
     names: {
       "chechia-bandeau-bleu-marine": "Navy blue",
       "chechia-crochet-beige": "Beige",
@@ -63,22 +67,22 @@ const en: Dictionary = {
     cta: "Order on WhatsApp", ranges: ["{min} to {max} pieces", "{min} to {max} pieces"], unit: "per piece, VAT included",
   },
   why: {
-    eyebrow: "Why AL-MUMAYYIZ", title: "Your reliable sourcing partner",
+    title: "Your reliable sourcing partner",
     items: [
       { title: "Production capacity", body: "An integrated factory built for high-volume, on-time production." },
       { title: "Factory prices", body: "Direct manufacturing with no middlemen, protecting your margins." },
-      { title: "Consistent quality", body: "Selected cotton and quality control throughout manufacturing." },
-      { title: "Worldwide export", body: "Parcel or container shipping with export documentation support." },
-      { title: "Accessible MOQ", body: "Start from 100 pieces per style before scaling your order." },
+      { title: "Consistent quality", body: "Quality control at every stage of manufacturing." },
+      { title: "Worldwide export", body: "Stock in France and Egypt. Shipping by parcel or container, with the documents." },
+      { title: "Accessible minimum", body: "From 50 pieces wholesale, and by the piece in France." },
     ],
   },
   factory: {
-    eyebrow: "Our factory", title: "AL-MUMAYYIZ, made in Egypt", imageAlt: "Three crocheted chechias on a workshop table", body: "Our factory controls the complete chain from yarn to finished chechia. Knitting, embroidery, quality control and packaging all happen under one roof.",
+    title: "Made in Egypt", imageAlt: "Three crocheted chechias on a workshop table", body: "Our factory controls the complete chain from yarn to finished chechia. Knitting, embroidery, quality control and packaging all happen under one roof.",
     stats: [{ value: "20K+", label: "pieces / month" }, { value: "15+", label: "years of expertise" }, { value: "30+", label: "team members" }, { value: "10", label: "export countries" }],
   },
   seo: { title: "Your trusted chechia wholesaler", body: "AL-MUMAYYIZ supplies retailers, importers and distributors with knitted men's chechia. As a direct manufacturer, we deliver quality, capacity and consistency for every wholesale order." },
   form: {
-    title: "Request your wholesale quote", body: "Tell us which products and quantities you need. Our team will review your request.", response: "Reply within 24–48 hours", direct: "Prefer to speak directly?", directBody: "Message us on WhatsApp for a quick reply.", whatsapp: "Open WhatsApp",
+    title: "Request your wholesale quote", body: "Tell us the styles and quantities you need. Reply within 24–48 hours.",
     fields: { name: "Full name", company: "Company", country: "Country", email: "Email", phone: "Phone / WhatsApp", product: "Product(s) of interest", quantity: "Estimated quantity", message: "Your message" },
     productOptions: [{ value: "beige", label: "Beige chechia" }, { value: "olive", label: "Olive chechia" }, { value: "black", label: "Black chechia" }, { value: "mixed", label: "Mixed styles" }],
     quantityOptions: [{ value: "100", label: "100 pieces" }, { value: "250", label: "250 pieces" }, { value: "500", label: "500 pieces" }, { value: "1000", label: "1,000 pieces" }, { value: "2500", label: "2,500 pieces" }, { value: "5000+", label: "5,000 pieces or more" }],
@@ -86,8 +90,9 @@ const en: Dictionary = {
     submit: "Send request", pending: "Sending…", success: "Thank you! Your request has been saved and emailed.", error: "We could not process your request.", errorValidation: "Check the required fields.", errorDatabase: "Your request could not be saved. Please try again later.", errorEmail: "Your request is saved, but the email could not be sent. We will process it as soon as possible.", errorCaptcha: "The anti-bot check failed. Refresh it and try again.", errorRateLimit: "Too many requests were sent. Please try again in one hour.",
   },
   faq: { title: "Frequently asked questions", items: [
-    { question: "What is the minimum order?", answer: "The minimum order is 100 pieces per style." },
-    { question: "Do you ship internationally?", answer: "Yes, we export worldwide with the required documentation." },
+    { question: "What is the minimum order?", answer: "Retail in France, from 1 piece. Wholesale, from 50 pieces, in an assorted lot (colours, styles, sizes) or according to your request." },
+    { question: "Do you ship internationally?", answer: "Yes. Europe and the Americas: wholesale prices as shown, plus shipping. Africa and the Middle East: on request. Pickup is possible in Cairo." },
+    { question: "Where are orders shipped from?", answer: "From our stock in France or in Egypt, depending on availability and destination." },
     { question: "What are your production lead times?", answer: "Lead times depend on volume and are confirmed with your quote." },
   ] },
   footer: { tagline: "Chechia manufacturer & wholesaler, based in Egypt.", rights: "All rights reserved.", legal: "Legal notice", privacy: "Privacy" },

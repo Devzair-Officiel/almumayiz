@@ -47,7 +47,7 @@ export function PricingTable({ view }: { view: PricingView }) {
                     <strong>{zones[key].rows[selected[key]].summary}</strong>
                     <p>{zones[key].rows[selected[key]].perUnit}</p>
                   </div>
-                  <a className="button button-gold" href="#contact">{view.tierCta}</a>
+                  <a className="button button-primary" href="#contact">{view.tierCta}</a>
                 </div>
               )}
             </div>
@@ -79,7 +79,7 @@ export function PricingTable({ view }: { view: PricingView }) {
         <div className="pricing-card pricing-quote" hidden={zone !== "quote"}>
           <strong>{zones.quote.cardTitle}</strong>
           <p>{zones.quote.cardBody}</p>
-          <a className="button button-gold" href="#contact">{zones.quote.cta}</a>
+          <a className="button button-primary" href="#contact">{zones.quote.cta}</a>
         </div>
       </div>
     </div>

@@ -142,7 +142,7 @@ export default async function GrossisteChechiaPage() {
                 chéchias en gros, avec une commande minimum de 100 pièces, un devis adapté et un suivi professionnel.
               </p>
               <div className="hero-actions">
-                <a className="button button-gold" href="/fr#contact">Demander un devis</a>
+                <a className="button button-primary" href="/fr#contact">Demander un devis</a>
                 <a className="button button-outline" href={WHATSAPP_URL} target="_blank" rel="noreferrer">
                   {copy.hero.whatsapp} ↗
                 </a>
@@ -281,7 +281,7 @@ export default async function GrossisteChechiaPage() {
                 professionnel.
               </p>
               <div className="hero-actions">
-                <a className="button button-gold" href="/fr#contact">Demander un devis</a>
+                <a className="button button-primary" href="/fr#contact">Demander un devis</a>
                 <a className="button button-outline" href={WHATSAPP_URL} target="_blank" rel="noreferrer">
                   {copy.hero.whatsapp} ↗
                 </a>

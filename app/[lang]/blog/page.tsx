@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { ArticleCard, BlogFooter, BlogHeader } from "@/components/blog-shell";
+import { ArticleCard } from "@/components/blog-shell";
+import { SiteFooter, SiteHeader } from "@/components/site-shell";
 import { listPublishedArticles } from "@/lib/articles";
 import { blogCopy } from "@/lib/blog-copy";
-import { isLocale } from "@/lib/i18n";
+import { getDictionary, isLocale } from "@/lib/i18n";
 import { getSiteUrl } from "@/lib/site-url";
 
 export const dynamic = "force-dynamic";
@@ -40,10 +41,11 @@ export default async function BlogPage({ params }: { params: Promise<{ lang: str
   if (!isLocale(lang)) notFound();
   const articles = await listPublishedArticles(lang);
   const t = blogCopy[lang];
+  const copy = await getDictionary(lang);
 
   return (
     <>
-      <BlogHeader locale={lang} />
+      <SiteHeader locale={lang} copy={copy} />
       <main>
         <section className="blog-hero">
           <div className="page-shell">
@@ -66,7 +68,7 @@ export default async function BlogPage({ params }: { params: Promise<{ lang: str
           }
         </section>
       </main>
-      <BlogFooter locale={lang} />
+      <SiteFooter locale={lang} copy={copy} />
     </>
   );
 }

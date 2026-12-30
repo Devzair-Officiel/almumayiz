@@ -134,7 +134,7 @@ export default async function FabricantChechiaPage() {
                 devis adapté au projet.
               </p>
               <div className="hero-actions">
-                <a className="button button-gold" href="/fr#contact">Demander un devis</a>
+                <a className="button button-primary" href="/fr#contact">Demander un devis</a>
                 <a className="button button-outline" href={WHATSAPP_URL} target="_blank" rel="noreferrer">
                   {copy.hero.whatsapp} ↗
                 </a>
@@ -303,7 +303,7 @@ export default async function FabricantChechiaPage() {
                 un devis adapté à votre projet professionnel.
               </p>
               <div className="hero-actions">
-                <a className="button button-gold" href="/fr#contact">Demander un devis</a>
+                <a className="button button-primary" href="/fr#contact">Demander un devis</a>
                 <a className="button button-outline" href={WHATSAPP_URL} target="_blank" rel="noreferrer">
                   {copy.hero.whatsapp} ↗
                 </a>

@@ -66,7 +66,7 @@ export function QuoteForm({ locale, copy, turnstileSiteKey }: { locale: Locale; 
         <div className="cf-turnstile" data-sitekey={turnstileSiteKey} data-theme="light" data-size="flexible" data-language={locale} />
       </div>
       <p className="privacy-notice">{copy.privacyNotice} <Link href={`/${locale}/confidentialite`}>{copy.privacyLink}</Link>.</p>
-      <button className="button button-gold submit-button" type="submit" disabled={pending}>
+      <button className="button button-primary submit-button" type="submit" disabled={pending}>
         {pending ? copy.pending : copy.submit}
       </button>
       <p className={`form-status ${state.status}`} aria-live="polite">

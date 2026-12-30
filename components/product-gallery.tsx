@@ -19,7 +19,7 @@ type GalleryCopy = {
   showLess: string;
 };
 
-export function ProductGallery({ items, copy }: { items: GalleryItem[]; copy: GalleryCopy }) {
+export function ProductGallery({ items, copy, children }: { items: GalleryItem[]; copy: GalleryCopy; children: React.ReactNode }) {
   const [filter, setFilter] = useState<Filter>("all");
   const [expanded, setExpanded] = useState(false);
   const toggleRef = useRef<HTMLButtonElement>(null);
@@ -40,19 +40,22 @@ export function ProductGallery({ items, copy }: { items: GalleryItem[]; copy: Ga
 
   return (
     <>
-      <div className="product-filters" role="group" aria-label={copy.filtersLabel}>
-        {FILTERS.map((value) => (
-          <button
-            key={value}
-            type="button"
-            className={`button ${filter === value ? "button-dark" : "button-outline"}`}
-            aria-pressed={filter === value}
-            onClick={() => selectFilter(value)}
-          >
-            {value === "all" ? copy.filterAll : copy.ranges[value]}{" "}
-            <span>({value === "all" ? items.length : items.filter((item) => item.range === value).length})</span>
-          </button>
-        ))}
+      <div className="gallery-head">
+        {children}
+        <div className="product-filters" role="group" aria-label={copy.filtersLabel}>
+          {FILTERS.map((value) => (
+            <button
+              key={value}
+              type="button"
+              className={`button ${filter === value ? "button-dark" : "button-outline"}`}
+              aria-pressed={filter === value}
+              onClick={() => selectFilter(value)}
+            >
+              {value === "all" ? copy.filterAll : copy.ranges[value]}{" "}
+              <span>({value === "all" ? items.length : items.filter((item) => item.range === value).length})</span>
+            </button>
+          ))}
+        </div>
       </div>
       <div className="product-grid" id="product-grid">
         {items.map((item) => (
@@ -62,7 +65,7 @@ export function ProductGallery({ items, copy }: { items: GalleryItem[]; copy: Ga
               width={1000}
               height={1000}
               alt={item.alt}
-              sizes="(max-width: 780px) calc(50vw - 23px), (max-width: 1220px) calc(25vw - 29px), 277px"
+              sizes="(max-width: 599px) calc(50vw - 27px), (max-width: 859px) calc(33vw - 22px), (max-width: 1220px) calc(25vw - 20px), 285px"
             />
             <h3>{item.name}</h3>
             <p>{copy.ranges[item.range]}</p>
