@@ -28,6 +28,10 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       { source: "/", destination: "/fr", permanent: true },
+      { source: "/images/products/beige.webp", destination: "/images/products/chechia-bandeau-beige-noir.webp", statusCode: 301 },
+      { source: "/images/products/olive.webp", destination: "/images/products/chechia-bandeau-olive-anthracite.webp", statusCode: 301 },
+      { source: "/images/products/black.webp", destination: "/images/products/chechia-bandeau-noir-uni.webp", statusCode: 301 },
+      { source: "/images/factory/atelier-chechias.webp", destination: "/images/factory/atelier-al-mumayyiz.webp", statusCode: 301 },
     ];
   },
   async headers() {
