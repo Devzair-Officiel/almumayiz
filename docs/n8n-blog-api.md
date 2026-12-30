@@ -32,7 +32,7 @@ Exemple de corps JSON pour une création :
   "seoDescription": "Découvrez les critères de qualité et de quantité pour vos commandes de chéchias en gros.",
   "seoKeywords": "chéchia en gros, fabricant de chéchias, fournisseur B2B",
   "canonicalUrl": null,
-  "author": "AL MUMAYIZ",
+  "author": "AL-MUMAYYIZ",
   "status": "PUBLISHED"
 }
 ```
