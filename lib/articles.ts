@@ -15,7 +15,7 @@ export const articleSchema = z.object({
   seoDescription: z.string().trim().max(170).nullable().optional(),
   seoKeywords: z.string().trim().max(300).nullable().optional(),
   canonicalUrl: z.string().trim().max(500).nullable().optional(),
-  author: z.string().trim().min(2).max(120).default("AL MUMAYIZ"),
+  author: z.string().trim().min(2).max(120).default("AL-MUMAYYIZ"),
   status: z.enum(["DRAFT", "PUBLISHED"]),
   publishedAt: z.coerce.date().nullable().optional(),
 });
@@ -41,7 +41,7 @@ export function articleInputFromForm(formData: FormData): ArticleInput {
     seoDescription: nullable(formData.get("seoDescription")),
     seoKeywords: nullable(formData.get("seoKeywords")),
     canonicalUrl: nullable(formData.get("canonicalUrl")),
-    author: formData.get("author") || "AL MUMAYIZ",
+    author: formData.get("author") || "AL-MUMAYYIZ",
     status,
     publishedAt: status === "PUBLISHED" ? (rawDate ? new Date(rawDate) : new Date()) : null,
   });

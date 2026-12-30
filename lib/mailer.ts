@@ -43,7 +43,7 @@ function getTransporter() {
 
 export async function sendQuoteEmail(quote: QuoteEmail) {
   const recipient = process.env.QUOTE_RECIPIENT_EMAIL ?? "contact@al-mumayiz.com";
-  const from = process.env.SMTP_FROM ?? `AL MUMAYIZ <${process.env.SMTP_USER}>`;
+  const from = process.env.SMTP_FROM ?? `AL-MUMAYYIZ <${process.env.SMTP_USER}>`;
   const subject = `Nouvelle demande de devis — ${quote.name}`;
   const rows = [
     ["Nom", quote.name],

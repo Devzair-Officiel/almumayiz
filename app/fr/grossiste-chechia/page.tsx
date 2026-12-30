@@ -7,21 +7,21 @@ import { getSiteUrl } from "@/lib/site-url";
 
 const SITE_URL = getSiteUrl();
 const PAGE_PATH = "/fr/grossiste-chechia";
-const TITLE = "Grossiste chéchia & achat en gros | AL MUMAYIZ";
+const TITLE = "Grossiste chéchia & achat en gros | AL-MUMAYYIZ";
 const DESCRIPTION =
-  "Achetez vos chéchias en gros avec AL MUMAYIZ : grossiste et fabricant B2B pour boutiques, revendeurs et importateurs. Minimum 100 pièces.";
+  "Achetez vos chéchias en gros avec AL-MUMAYYIZ : grossiste et fabricant B2B pour boutiques, revendeurs et importateurs. Minimum 100 pièces.";
 
 export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
   alternates: { canonical: `${SITE_URL}${PAGE_PATH}` },
   openGraph: {
-    title: "Grossiste chéchia & achat en gros | AL MUMAYIZ",
+    title: "Grossiste chéchia & achat en gros | AL-MUMAYYIZ",
     description:
       "Chéchias en gros pour professionnels : minimum 100 pièces et devis.",
     type: "website",
     url: `${SITE_URL}${PAGE_PATH}`,
-    images: [{ url: `${SITE_URL}/images/brand/og-default.jpg`, alt: "Grossiste chéchia AL MUMAYIZ" }],
+    images: [{ url: `${SITE_URL}/images/brand/og-default.jpg`, alt: "Grossiste chéchia AL-MUMAYYIZ" }],
   },
   robots: { index: true, follow: true },
 };
@@ -53,7 +53,7 @@ const pros = [
 
 const processSteps = [
   "Indiquez vos modèles, coloris, tailles et quantités souhaitées via le formulaire de devis.",
-  "AL MUMAYIZ examine la faisabilité de votre demande et revient vers vous pour toute précision nécessaire.",
+  "AL-MUMAYYIZ examine la faisabilité de votre demande et revient vers vous pour toute précision nécessaire.",
   "Un devis professionnel est préparé et transmis selon votre projet, sans engagement de votre part.",
   "La commande est confirmée après validation des informations.",
 ];
@@ -61,11 +61,11 @@ const processSteps = [
 const faqItems = [
   {
     q: "Quelle est la commande minimum pour acheter des chéchias en gros ?",
-    a: "La commande minimum chez AL MUMAYIZ est de 100 pièces. Ce minimum s'applique à l'ensemble de la commande, avec la possibilité de répartir sur plusieurs coloris ou modèles.",
+    a: "La commande minimum chez AL-MUMAYYIZ est de 100 pièces. Ce minimum s'applique à l'ensemble de la commande, avec la possibilité de répartir sur plusieurs coloris ou modèles.",
   },
   {
-    q: "AL MUMAYIZ vend-il aux particuliers ?",
-    a: "Non. AL MUMAYIZ est exclusivement orienté B2B. Nous travaillons avec les boutiques, revendeurs, importateurs et distributeurs.",
+    q: "AL-MUMAYYIZ vend-il aux particuliers ?",
+    a: "Non. AL-MUMAYYIZ est exclusivement orienté B2B. Nous travaillons avec les boutiques, revendeurs, importateurs et distributeurs.",
   },
   {
     q: "Comment demander un devis pour des chéchias en gros ?",
@@ -73,7 +73,7 @@ const faqItems = [
   },
   {
     q: "Quelle différence entre chéchia, chechia, chachia et chachiya ?",
-    a: "Ces quatre orthographes désignent le même couvre-chef traditionnel à fond plat. Les variantes dépendent de la langue de référence, de la région ou de l'usage courant. Chez AL MUMAYIZ, le terme retenu est « chéchia ».",
+    a: "Ces quatre orthographes désignent le même couvre-chef traditionnel à fond plat. Les variantes dépendent de la langue de référence, de la région ou de l'usage courant. Chez AL-MUMAYYIZ, le terme retenu est « chéchia ».",
   },
 ];
 
@@ -89,7 +89,7 @@ const jsonLd = [
   {
     "@context": "https://schema.org",
     "@type": "Organization",
-    name: "AL MUMAYIZ",
+    name: "AL-MUMAYYIZ",
     url: SITE_URL,
     description:
       "Grossiste, fabricant et fournisseur B2B de chéchias en gros. Usine de production en Égypte. Commande minimum 100 pièces. Vente en gros exclusivement.",
@@ -102,7 +102,7 @@ const jsonLd = [
       "Service B2B de vente en gros de chéchias tricotées. Commande minimum 100 pièces. Devis sur demande. Disponible pour boutiques, revendeurs, importateurs et distributeurs.",
     provider: {
       "@type": "Organization",
-      name: "AL MUMAYIZ",
+      name: "AL-MUMAYYIZ",
       url: SITE_URL,
     },
     serviceType: "Vente en gros",
@@ -138,7 +138,7 @@ export default async function GrossisteChechiaPage() {
               <p className="eyebrow">Vente en gros · B2B · Fabricant</p>
               <h1>Grossiste chéchia pour professionnels</h1>
               <p className="hero-body">
-                AL MUMAYIZ accompagne les boutiques, revendeurs, importateurs et distributeurs dans l'achat de
+                AL-MUMAYYIZ accompagne les boutiques, revendeurs, importateurs et distributeurs dans l'achat de
                 chéchias en gros, avec une commande minimum de 100 pièces, un devis adapté et un suivi professionnel.
               </p>
               <div className="hero-actions">
@@ -177,7 +177,7 @@ export default async function GrossisteChechiaPage() {
                 tester une gamme ou préparer un réassort. Acheter des chéchias en gros directement auprès du
                 fabricant vous permet de maîtriser vos coûts, d'assurer la cohérence des lots et de proposer
                 une sélection régulière à votre clientèle. Que vous gériez une boutique islamique, une boutique
-                en ligne ou un réseau de distribution, AL MUMAYIZ vous propose la chéchia homme en gros adaptée
+                en ligne ou un réseau de distribution, AL-MUMAYYIZ vous propose la chéchia homme en gros adaptée
                 à vos volumes : modèles tricotés en coton, disponibles en plusieurs coloris et tailles. En tant
                 que fournisseur chéchia spécialisé, nous travaillons exclusivement avec des professionnels.
               </p>
@@ -187,7 +187,7 @@ export default async function GrossisteChechiaPage() {
               <h2>Pourquoi choisir un grossiste spécialisé en chéchias ?</h2>
               <p>
                 Un grossiste spécialisé en chéchias ne fonctionne pas comme un distributeur généraliste qui
-                référence des centaines de produits différents. Chez AL MUMAYIZ, la chéchia est le seul produit :
+                référence des centaines de produits différents. Chez AL-MUMAYYIZ, la chéchia est le seul produit :
                 nous la tricotons, la contrôlons et la conditionnons dans notre usine en Égypte. Cette
                 spécialisation garantit une régularité des lots d'une commande à l'autre, un interlocuteur
                 qui connaît le produit en profondeur, et une gamme de coloris cohérente pour vos besoins de
@@ -246,7 +246,7 @@ export default async function GrossisteChechiaPage() {
             <div>
               <h2>Régularité et contrôle avant commande</h2>
               <p>
-                AL MUMAYIZ s'engage sur la régularité des lots : les chéchias de votre deuxième commande doivent être
+                AL-MUMAYYIZ s'engage sur la régularité des lots : les chéchias de votre deuxième commande doivent être
                 identiques à celles de la première en termes de matière, de taille et de finition. Cette cohérence
                 est essentielle pour tout revendeur chéchia qui souhaite construire une offre stable et fidéliser
                 sa clientèle.
@@ -276,7 +276,7 @@ export default async function GrossisteChechiaPage() {
             <div className="cta-box">
               <h2>Vous cherchez un grossiste chéchia pour votre boutique ?</h2>
               <p>
-                Indiquez vos quantités et vos modèles souhaités. AL MUMAYIZ vous accompagne dans votre achat
+                Indiquez vos quantités et vos modèles souhaités. AL-MUMAYYIZ vous accompagne dans votre achat
                 de chéchias en gros avec une commande minimum de 100 pièces et un devis adapté à votre projet
                 professionnel.
               </p>

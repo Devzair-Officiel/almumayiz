@@ -68,7 +68,7 @@ export default async function ArticlePage({ params }: Props) {
     datePublished: article.publishedAt?.toISOString(),
     dateModified: article.updatedAt.toISOString(),
     author: { "@type": "Organization", name: article.author },
-    publisher: { "@type": "Organization", name: "AL MUMAYIZ" },
+    publisher: { "@type": "Organization", name: "AL-MUMAYYIZ" },
     mainEntityOfPage: new URL(`/${lang}/blog/${article.slug}`, baseUrl).toString(),
   };
 
@@ -81,7 +81,7 @@ export default async function ArticlePage({ params }: Props) {
             <Link href={`/${lang}/blog`}>
               <span aria-hidden="true">←</span> {t.back}
             </Link>
-            <p className="eyebrow">AL MUMAYIZ · {t.blog}</p>
+            <p className="eyebrow">AL-MUMAYYIZ · {t.blog}</p>
             <h1>{article.title}</h1>
             <p className="article-lead">{article.excerpt}</p>
             <div className="article-meta">

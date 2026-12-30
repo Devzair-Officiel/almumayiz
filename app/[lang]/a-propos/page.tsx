@@ -12,7 +12,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
   const siteUrl = getSiteUrl();
   const copy = await getDictionary(lang);
   return {
-    title: `${copy.about.title} | AL MUMAYIZ`,
+    title: `${copy.about.title} | AL-MUMAYYIZ`,
     description: copy.about.sub,
     alternates: {
       canonical: `${siteUrl}/${lang}/a-propos`,
@@ -24,7 +24,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
       },
     },
     openGraph: {
-      title: `${copy.about.title} | AL MUMAYIZ`,
+      title: `${copy.about.title} | AL-MUMAYYIZ`,
       description: copy.about.sub,
       type: "website",
       url: `${siteUrl}/${lang}/a-propos`,

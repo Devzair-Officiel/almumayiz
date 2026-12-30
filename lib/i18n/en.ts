@@ -2,10 +2,10 @@ import type { Dictionary } from "./types";
 
 const en: Dictionary = {
   localeName: "English", direction: "ltr",
-  metadata: { title: "Wholesale Chechia | AL MUMAYIZ Manufacturer", description: "Men's chechia manufacturer and wholesaler in Egypt. Factory prices and worldwide export." },
+  metadata: { title: "AL-MUMAYYIZ Chechia: Wholesaler and Manufacturer in Egypt", description: "Men's chechia manufacturer and wholesaler in Egypt. Factory prices and worldwide export." },
   nav: { products: "Products", factory: "Our factory", why: "Why us", faq: "FAQ", blog: "Blog", quote: "Request a quote", about: "About" },
   topbar: "Minimum order 100 pieces · Factory production — Egypt",
-  hero: { eyebrow: "Chechia wholesaler & manufacturer", before: "Wholesale ", accent: "chechia", after: ", straight from our factory.", body: "AL MUMAYIZ manufactures and exports men's chechia caps in large quantities from Egypt. Craft quality, high capacity and factory prices for professionals.", quote: "Request a wholesale quote", whatsapp: "Chat on WhatsApp" },
+  hero: { eyebrow: "Chechia wholesaler & manufacturer", before: "Wholesale ", accent: "chechia", after: ", straight from our factory.", body: "AL-MUMAYYIZ manufactures and exports men's chechia caps in large quantities from Egypt. Craft quality, high capacity and factory prices for professionals.", quote: "Request a wholesale quote", whatsapp: "Chat on WhatsApp" },
   stats: [{ value: "20K+", label: "pieces / month" }, { value: "100", label: "minimum order" }, { value: "10", label: "countries supplied" }],
   markets: { title: "We supply professionals worldwide", items: ["France & Europe", "Maghreb", "Middle East & Gulf", "Africa", "Worldwide"] },
   products: {
@@ -37,7 +37,7 @@ const en: Dictionary = {
     alts: { bandeau: "Men's chechia with band, {name}", crochet: "Men's crochet chechia, {name}" },
   },
   why: {
-    eyebrow: "Why AL MUMAYIZ", title: "Your reliable sourcing partner",
+    eyebrow: "Why AL-MUMAYYIZ", title: "Your reliable sourcing partner",
     items: [
       { title: "Production capacity", body: "An integrated factory built for high-volume, on-time production." },
       { title: "Factory prices", body: "Direct manufacturing with no middlemen, protecting your margins." },
@@ -47,10 +47,10 @@ const en: Dictionary = {
     ],
   },
   factory: {
-    eyebrow: "Our factory", title: "AL MUMAYIZ, made in Egypt", imageAlt: "Three crocheted chechias on a workshop table", body: "Our factory controls the complete chain from yarn to finished chechia. Knitting, embroidery, quality control and packaging all happen under one roof.",
+    eyebrow: "Our factory", title: "AL-MUMAYYIZ, made in Egypt", imageAlt: "Three crocheted chechias on a workshop table", body: "Our factory controls the complete chain from yarn to finished chechia. Knitting, embroidery, quality control and packaging all happen under one roof.",
     stats: [{ value: "20K+", label: "pieces / month" }, { value: "15+", label: "years of expertise" }, { value: "30+", label: "team members" }, { value: "10", label: "export countries" }],
   },
-  seo: { title: "Your trusted chechia wholesaler", body: "AL MUMAYIZ supplies retailers, importers and distributors with knitted men's chechia. As a direct manufacturer, we deliver quality, capacity and consistency for every wholesale order." },
+  seo: { title: "Your trusted chechia wholesaler", body: "AL-MUMAYYIZ supplies retailers, importers and distributors with knitted men's chechia. As a direct manufacturer, we deliver quality, capacity and consistency for every wholesale order." },
   form: {
     title: "Request your wholesale quote", body: "Tell us which products and quantities you need. Our team will review your request.", response: "Reply within 24–48 hours", direct: "Prefer to speak directly?", directBody: "Message us on WhatsApp for a quick reply.", whatsapp: "Open WhatsApp",
     fields: { name: "Full name", company: "Company", country: "Country", email: "Email", phone: "Phone / WhatsApp", product: "Product(s) of interest", quantity: "Estimated quantity", message: "Your message" },
@@ -66,8 +66,8 @@ const en: Dictionary = {
   ] },
   footer: { tagline: "Chechia manufacturer & wholesaler, based in Egypt.", rights: "All rights reserved.", legal: "Legal notice", privacy: "Privacy" },
   about: {
-    eyebrow: "About AL MUMAYIZ", title: "The wholesale chechia specialist",
-    sub: "AL MUMAYIZ is a manufacturer and wholesaler of men's chechia caps based in Egypt. We supply wholesalers, retailers and distributors worldwide, straight from our factory.",
+    eyebrow: "About AL-MUMAYYIZ", title: "The wholesale chechia specialist",
+    sub: "AL-MUMAYYIZ is a manufacturer and wholesaler of men's chechia caps based in Egypt. We supply wholesalers, retailers and distributors worldwide, straight from our factory.",
     storyEyebrow: "Our story", storyTitle: "From yarn to chechia, under one roof",
     storyP1: "Specialised in chechia from the start, we built an integrated factory in Egypt that controls every step: knitting, embroidery, quality control and packaging.",
     storyP2: "This full control lets us offer factory prices, consistent quality and a production capacity suited to wholesale orders, from the first carton to a full container.",

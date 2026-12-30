@@ -86,7 +86,7 @@ function Contact({ locale, copy }: { locale: Locale; copy: Dictionary }) {
     ?? "1x00000000000000000000AA";
   return (
     <section className="section contact" id="contact"><div className="page-shell contact-grid">
-      <div className="contact-copy"><p className="eyebrow">B2B · AL MUMAYIZ</p><h2>{copy.form.title}</h2><p>{copy.form.body}</p><strong className="response-time">✓ {copy.form.response}</strong>
+      <div className="contact-copy"><p className="eyebrow">B2B · AL-MUMAYYIZ</p><h2>{copy.form.title}</h2><p>{copy.form.body}</p><strong className="response-time">✓ {copy.form.response}</strong>
         <div className="direct-contact"><h3>{copy.form.direct}</h3><p>{copy.form.directBody}</p><a href={WHATSAPP_URL} target="_blank" rel="noreferrer">{copy.form.whatsapp} · <bdi>{WHATSAPP_DISPLAY}</bdi> ↗</a></div>
       </div>
       <QuoteForm locale={locale} copy={copy.form} turnstileSiteKey={turnstileSiteKey} />
