@@ -298,7 +298,7 @@ export default async function FabricantChechiaPage() {
             <div className="cta-box">
               <h2>Vous cherchez un fabricant de chéchias pour votre projet ?</h2>
               <p>
-                Indiquez vos modèles, quantités et options souhaitées. AL MUMAYIZ vous accompagne dans
+                Indiquez vos modèles et quantités souhaités. AL MUMAYIZ vous accompagne dans
                 votre approvisionnement en chéchias en gros avec une commande minimum de 100 pièces et
                 un devis adapté à votre projet professionnel.
               </p>
