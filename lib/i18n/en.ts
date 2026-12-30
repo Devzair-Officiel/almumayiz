@@ -36,6 +36,32 @@ const en: Dictionary = {
     filterAll: "All", filtersLabel: "Filter styles", showAll: "View all styles", showLess: "Show less",
     alts: { bandeau: "Men's chechia with band, {name}", crochet: "Men's crochet chechia, {name}" },
   },
+  pricing: {
+    eyebrow: "Factory prices", title: "Wholesale chechia prices", zonesLabel: "Delivery area", pieces: "{n} pieces",
+    tier: "Your tier", tierLine: "{quantity}: {total}", perUnit: "i.e. {price} per piece", tierCta: "Request this quote",
+    columns: { quantity: "Quantity", unit: "Price / piece", total: "Total", discount: "Discount" },
+    zones: {
+      europe: {
+        tab: "Europe & Americas", head: "Europe and the Americas · prices include VAT · shipping not included",
+        body: "The larger the quantity, the lower the price per piece. Lots with assorted colours, styles and sizes, or made up to your request.",
+        note: "Prices include VAT, shipping is extra. In France: {deliveryMin} to {deliveryMax} for {deliveryMinQuantity} to {deliveryMaxQuantity} pieces, depending on the quantity.",
+      },
+      cairo: {
+        tab: "Pickup in Cairo", head: "Pickup in Cairo · in Egyptian pounds · no delivery charge",
+        body: "You collect the order on site, in Cairo. From 100 pieces, in assorted lots or made up to your request.",
+        note: "On-site pickup only.",
+      },
+      quote: {
+        tab: "Africa & Middle East", head: "Africa and the Middle East", body: "The price depends on the destination and the quantity.",
+        cardTitle: "Price on request", cardBody: "Tell us the country, the quantity and the styles.", cta: "Request a quote",
+      },
+    },
+  },
+  retail: {
+    eyebrow: "Individual customers in France", title: "Buy chechias individually",
+    body: "From 1 to 49 pieces. Prices include VAT. Delivery in France: {retailDelivery}. Order on WhatsApp or with the form.",
+    cta: "Order on WhatsApp", ranges: ["{min} to {max} pieces", "{min} to {max} pieces"], unit: "per piece, VAT included",
+  },
   why: {
     eyebrow: "Why AL-MUMAYYIZ", title: "Your reliable sourcing partner",
     items: [

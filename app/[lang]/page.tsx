@@ -4,8 +4,10 @@ import { notFound } from "next/navigation";
 import { SiteFooter, SiteHeader, WHATSAPP_DISPLAY, WHATSAPP_URL } from "@/components/site-shell";
 
 const QuoteForm = dynamic(() => import("@/components/quote-form").then((m) => ({ default: m.QuoteForm })));
+import { PricingTable, type PricingView } from "@/components/pricing-table";
 import { ProductGallery } from "@/components/product-gallery";
 import { getDictionary, isLocale, type Dictionary, type Locale } from "@/lib/i18n";
+import { cairoWholesale, europeWholesale, formatNumber, formatPrice, getTierRows, retail, withPrices } from "@/lib/pricing";
 import { getProductAlt, products, type ProductSlug } from "@/lib/products";
 import { getSiteUrl } from "@/lib/site-url";
 
@@ -76,6 +78,51 @@ function Products({ copy }: { copy: Dictionary }) {
   );
 }
 
+function Pricing({ locale, copy }: { locale: Locale; copy: Dictionary["pricing"] }) {
+  // Tout est mis en forme côté serveur : le navigateur reçoit des textes, pas des nombres à formater.
+  const rows = (zone: typeof europeWholesale | typeof cairoWholesale) => getTierRows(zone, locale).map((row) => {
+    const quantity = copy.pieces.replace("{n}", formatNumber(row.quantity, locale));
+    return {
+      ...row,
+      quantity,
+      summary: copy.tierLine.replace("{quantity}", quantity).replace("{total}", row.total),
+      perUnit: copy.perUnit.replace("{price}", row.unit),
+    };
+  });
+  const { europe, cairo, quote } = copy.zones;
+  const view: PricingView = {
+    eyebrow: copy.eyebrow, title: copy.title, zonesLabel: copy.zonesLabel, tier: copy.tier, tierCta: copy.tierCta, columns: copy.columns,
+    zones: {
+      europe: { ...europe, note: withPrices(europe.note, locale), rows: rows(europeWholesale), initial: 1 },
+      cairo: { ...cairo, rows: rows(cairoWholesale), initial: 0 },
+      quote,
+    },
+  };
+  return <section className="pricing" id="tarifs"><PricingTable view={view} /></section>;
+}
+
+function Retail({ locale, copy }: { locale: Locale; copy: Dictionary["retail"] }) {
+  return (
+    <section className="retail page-shell" id="detail">
+      <div>
+        <p className="eyebrow">{copy.eyebrow}</p>
+        <h2>{copy.title}</h2>
+        <p>{withPrices(copy.body, locale)}</p>
+        <a className="button button-accent" href={WHATSAPP_URL} target="_blank" rel="noreferrer">{copy.cta}</a>
+      </div>
+      <div className="retail-cards">
+        {retail.tiers.map((tier, index) => (
+          <div key={tier.min}>
+            <p>{copy.ranges[index].replace("{min}", String(tier.min)).replace("{max}", String(tier.max))}</p>
+            <strong>{formatPrice(tier.unit, "EUR", locale)}</strong>
+            <span>{copy.unit}</span>
+          </div>
+        ))}
+      </div>
+    </section>
+  );
+}
+
 function Why({ copy }: { copy: Dictionary }) {
   return (
     <section className="section why" id="why"><div className="page-shell"><p className="eyebrow">{copy.why.eyebrow}</p><h2>{copy.why.title}</h2>
@@ -116,5 +163,5 @@ export default async function HomePage({ params }: { params: Promise<{ lang: str
   const { lang } = await params;
   if (!isLocale(lang)) notFound();
   const copy = await getDictionary(lang);
-  return <><SiteHeader locale={lang} copy={copy} /><main><Hero copy={copy} /><section className="markets"><div className="page-shell"><p>{copy.markets.title}</p><div>{copy.markets.items.map((market) => <span key={market}>{market}</span>)}</div></div></section><Products copy={copy} /><Why copy={copy} /><Factory copy={copy} /><section className="seo-block"><div className="page-shell"><h2>{copy.seo.title}</h2><p>{copy.seo.body}</p></div></section><Contact locale={lang} copy={copy} /><Faq copy={copy} /></main><SiteFooter locale={lang} copy={copy} />{lang === "fr" && jsonLd.map((item) => <script key={item["@type"]} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(item).replace(/</g, "\\u003c") }} />)}</>;
+  return <><SiteHeader locale={lang} copy={copy} /><main><Hero copy={copy} /><section className="markets"><div className="page-shell"><p>{copy.markets.title}</p><div>{copy.markets.items.map((market) => <span key={market}>{market}</span>)}</div></div></section><Products copy={copy} /><Pricing locale={lang} copy={copy.pricing} /><Retail locale={lang} copy={copy.retail} /><Why copy={copy} /><Factory copy={copy} /><section className="seo-block"><div className="page-shell"><h2>{copy.seo.title}</h2><p>{copy.seo.body}</p></div></section><Contact locale={lang} copy={copy} /><Faq copy={copy} /></main><SiteFooter locale={lang} copy={copy} />{lang === "fr" && jsonLd.map((item) => <script key={item["@type"]} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(item).replace(/</g, "\\u003c") }} />)}</>;
 }

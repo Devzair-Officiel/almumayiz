@@ -23,6 +23,17 @@ export type Dictionary = {
     alts: Record<ProductRange, string>;
     filterAll: string; filtersLabel: string; showAll: string; showLess: string;
   };
+  pricing: {
+    eyebrow: string; title: string; zonesLabel: string; pieces: string;
+    tier: string; tierLine: string; perUnit: string; tierCta: string;
+    columns: { quantity: string; unit: string; total: string; discount: string };
+    zones: {
+      europe: { tab: string; head: string; body: string; note: string };
+      cairo: { tab: string; head: string; body: string; note: string };
+      quote: { tab: string; head: string; body: string; cardTitle: string; cardBody: string; cta: string };
+    };
+  };
+  retail: { eyebrow: string; title: string; body: string; cta: string; ranges: [string, string]; unit: string };
   why: { eyebrow: string; title: string; items: Array<{ title: string; body: string }> };
   factory: { eyebrow: string; title: string; imageAlt: string; body: string; stats: Array<{ value: string; label: string }> };
   seo: { title: string; body: string };

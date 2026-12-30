@@ -43,6 +43,32 @@ const fr: Dictionary = {
     filterAll: "Tous", filtersLabel: "Filtrer les modèles", showAll: "Voir tous les modèles", showLess: "Réduire",
     alts: { bandeau: "Chéchia homme à bandeau, coloris {name}", crochet: "Chéchia homme au crochet, coloris {name}" },
   },
+  pricing: {
+    eyebrow: "Prix d'usine", title: "Tarifs de gros des chéchias", zonesLabel: "Zone de livraison", pieces: "{n} pièces",
+    tier: "Votre palier", tierLine: "{quantity} : {total}", perUnit: "soit {price} la pièce", tierCta: "Demander ce devis",
+    columns: { quantity: "Quantité", unit: "Prix / pièce", total: "Total", discount: "Remise" },
+    zones: {
+      europe: {
+        tab: "Europe & Amérique", head: "Europe et Amérique · prix TTC · frais de transport en sus",
+        body: "Plus la quantité est grande, plus le prix à la pièce baisse. Lots assortis en couleurs, modèles et tailles, ou composition à votre demande.",
+        note: "Prix TTC, transport en plus. En France : de {deliveryMinNumber} à {deliveryMax} pour {deliveryMinQuantity} à {deliveryMaxQuantity} pièces, selon la quantité.",
+      },
+      cairo: {
+        tab: "Retrait au Caire", head: "Retrait au Caire · en livres égyptiennes · sans frais de livraison",
+        body: "Vous récupérez la commande sur place, au Caire. À partir de 100 pièces, en lots assortis ou à votre demande.",
+        note: "Retrait sur place uniquement.",
+      },
+      quote: {
+        tab: "Afrique & Moyen-Orient", head: "Afrique et Moyen-Orient", body: "Le tarif dépend de la destination et de la quantité.",
+        cardTitle: "Tarif sur devis", cardBody: "Indiquez le pays, la quantité et les modèles.", cta: "Demander un devis",
+      },
+    },
+  },
+  retail: {
+    eyebrow: "Particuliers en France", title: "La chéchia au détail",
+    body: "De 1 à 49 pièces. Prix TTC. Livraison en France : {retailDelivery}. Commande par WhatsApp ou par le formulaire.",
+    cta: "Commander sur WhatsApp", ranges: ["De {min} à {max} pièces", "De {min} à {max} pièces"], unit: "la pièce, TTC",
+  },
   why: {
     eyebrow: "Pourquoi AL-MUMAYYIZ", title: "Le partenaire de votre approvisionnement",
     items: [
