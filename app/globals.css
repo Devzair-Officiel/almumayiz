@@ -69,7 +69,7 @@ html:has(.drawer[open]) { overflow:hidden; scrollbar-gutter:stable; }
 .hero { padding-block:56px; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:48px; align-items:center; }
 .hero .eyebrow { margin-bottom:14px; }
 .hero-body { max-width:540px; margin:22px 0 28px; color:var(--text); font-size:17px; }
-.hero-actions { display:flex; flex-wrap:wrap; gap:12px; }.hero-actions .button { min-height:52px; }.with-whatsapp .button-outline { gap:.35em; white-space:nowrap; }
+.hero-actions { display:flex; flex-wrap:wrap; gap:12px; }.hero-actions .button { min-height:52px; }.with-whatsapp .button { gap:.35em; white-space:nowrap; }.label-short { display:none; }
 .hero-price { margin:22px 0 0; font-size:15px; }.hero-price strong { font-family:var(--serif); font-size:22px; line-height:1; }
 .hero-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
 .hero-grid img { width:100%; aspect-ratio:1; object-fit:cover; border-radius:16px; }
@@ -143,10 +143,11 @@ html:has(.drawer[open]) { overflow:hidden; scrollbar-gutter:stable; }
   .mobile-bar .button { flex:1; min-width:0; min-height:52px; padding:0 4px; font-size:14px; }
   .cookie-banner { bottom:var(--bar); width:100%; }.cookie-inner { border-radius:18px 18px 0 0; }
 }
-/* « Discuter sur WhatsApp » reste sur une ligne, à côté du premier bouton. */
-@media (max-width:700px) { .hero-actions.with-whatsapp { grid-template-columns:minmax(0,1fr) minmax(max-content,1fr); } }
-@media (max-width:440px) { .with-whatsapp .arrow { display:none; }.hero-actions.with-whatsapp .button { font-size:13.5px; } }
-@media (max-width:370px) { .hero-actions.with-whatsapp { gap:8px; }.hero-actions.with-whatsapp .button { font-size:12.5px; } }
+/* Les deux boutons restent côte à côte, chacun sur une ligne : le texte suit la largeur de l'écran. */
+@media (max-width:700px) { .hero-actions.with-whatsapp { grid-template-columns:repeat(2,minmax(max-content,1fr)); } }
+@media (max-width:480px) { .label-long { display:none; }.label-short { display:inline; } }
+@media (max-width:440px) { .hero-actions.with-whatsapp { grid-template-columns:auto auto; }.with-whatsapp .arrow { display:none; }.hero-actions.with-whatsapp .button { font-size:clamp(11.5px,3.68vw,13.5px); } }
+@media (max-width:370px) { .hero-actions.with-whatsapp { gap:8px; }.hero-actions.with-whatsapp .button { padding-inline:4px; } }
 @media (max-width:480px) { .form-grid,.footer-main { grid-template-columns:minmax(0,1fr); }.quote-form { padding:20px 16px; } }
 @media (prefers-reduced-motion:reduce) { html,.pricing-zones { scroll-behavior:auto; } *,.drawer::backdrop { transition:none!important; animation:none!important; } }
 

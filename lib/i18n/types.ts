@@ -17,7 +17,7 @@ export type Dictionary = {
     menu: string; openMenu: string; closeMenu: string; quickActions: string; barWholesale: string; barRetail: string;
   };
   topbar: string[];
-  hero: { eyebrow: string; before: string; accent: string; after: string; body: string; wholesale: string; retail: string; priceLine: string; quote: string; whatsapp: string };
+  hero: { eyebrow: string; before: string; accent: string; after: string; body: string; wholesale: string; retail: string; priceLine: string; quote: string; quoteShort: string; whatsapp: string };
   stats: Array<{ value: string; label: string }>;
   markets: { title: string; items: string[] };
   products: {

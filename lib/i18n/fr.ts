@@ -15,7 +15,7 @@ const fr: Dictionary = {
     eyebrow: "Grossiste & fabricant de chéchias", before: "La chéchia ", accent: "en gros", after: ", directement de notre usine.",
     body: "AL-MUMAYYIZ fabrique et exporte des chéchias pour homme en grande quantité depuis l'Égypte. Qualité artisanale, capacité élevée et prix d'usine pour les professionnels. Stock en France et en Égypte, vente au détail en France.",
     wholesale: "Tarifs de gros", retail: "Acheter au détail", priceLine: "En gros dès {wholesaleFrom} · au détail dès {retailFrom} la pièce, TTC",
-    quote: "Demander un devis en gros", whatsapp: "Discuter sur WhatsApp",
+    quote: "Demander un devis en gros", quoteShort: "Devis en gros", whatsapp: "Discuter sur WhatsApp",
   },
   stats: [{ value: "20K+", label: "pièces par mois" }, { value: "50", label: "pièces minimum en gros" }, { value: "15+", label: "ans de savoir-faire" }, { value: "10", label: "pays livrés" }],
   markets: { title: "Nous livrons les professionnels du monde entier", items: ["France & Europe", "Maghreb", "Moyen-Orient & Golfe", "Afrique", "International"] },

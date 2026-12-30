@@ -9,7 +9,7 @@ const en: Dictionary = {
   },
   topbar: ["Stock in France and Egypt", "Wholesale from 50 pieces", "Retail in France from 1 piece", "Quote within 24–48 hours"],
   hero: { eyebrow: "Chechia wholesaler & manufacturer", before: "Wholesale ", accent: "chechia", after: ", straight from our factory.", body: "AL-MUMAYYIZ manufactures and exports men's chechia caps in large quantities from Egypt. Craft quality, high capacity and factory prices for professionals. Stock in France and Egypt, retail sales in France.",
-    wholesale: "Wholesale prices", retail: "Buy retail", priceLine: "Wholesale from {wholesaleFrom} · retail from {retailFrom} per piece, VAT included", quote: "Request a wholesale quote", whatsapp: "Chat on WhatsApp" },
+    wholesale: "Wholesale prices", retail: "Buy retail", priceLine: "Wholesale from {wholesaleFrom} · retail from {retailFrom} per piece, VAT included", quote: "Request a wholesale quote", quoteShort: "Wholesale quote", whatsapp: "Chat on WhatsApp" },
   stats: [{ value: "20K+", label: "pieces per month" }, { value: "50", label: "pieces minimum for wholesale" }, { value: "15+", label: "years of expertise" }, { value: "10", label: "countries supplied" }],
   markets: { title: "We supply professionals worldwide", items: ["France & Europe", "Maghreb", "Middle East & Gulf", "Africa", "Worldwide"] },
   products: {
