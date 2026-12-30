@@ -11,7 +11,7 @@ export type Dictionary = {
   localeName: string;
   direction: "ltr" | "rtl";
   metadata: { title: string; description: string };
-  nav: { products: string; factory: string; why: string; process: string; faq: string; blog: string; quote: string; about: string };
+  nav: { products: string; factory: string; why: string; faq: string; blog: string; quote: string; about: string };
   topbar: string;
   hero: { eyebrow: string; before: string; accent: string; after: string; body: string; quote: string; whatsapp: string };
   stats: Array<{ value: string; label: string }>;
@@ -22,11 +22,9 @@ export type Dictionary = {
     ranges: Record<ProductRange, string>;
     alts: Record<ProductRange, string>;
     filterAll: string; filtersLabel: string; showAll: string; showLess: string;
-    customTitle: string; customBody: string;
   };
   why: { eyebrow: string; title: string; items: Array<{ title: string; body: string }> };
   factory: { eyebrow: string; title: string; imageAlt: string; body: string; stats: Array<{ value: string; label: string }> };
-  process: { title: string; items: Array<{ title: string; body: string }> };
   seo: { title: string; body: string };
   form: {
     title: string; body: string; response: string; direct: string; directBody: string; whatsapp: string;
