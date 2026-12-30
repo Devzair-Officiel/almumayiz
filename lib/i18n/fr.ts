@@ -94,7 +94,7 @@ const fr: Dictionary = {
     productOptions: { band: "Avec bandeau", crochet: "Tout crochet (Al Baraka)", mixed: "Assortiment" },
     quantityOptions: { "1-9": "1 à 9 pièces (détail)", "10-49": "10 à 49 pièces (détail)", "50": "50 pièces", "100": "100 pièces", "200": "200 pièces", "250": "250 pièces (retrait au Caire)", "500": "500 pièces", "1000": "1 000 pièces", "1000+": "Plus de 1 000 pièces" },
     deliveryOptions: { france: "Livraison en France", "europe-americas": "Livraison en Europe ou Amérique", cairo: "Retrait au Caire", "africa-middle-east": "Afrique ou Moyen-Orient (sur devis)" },
-    selectPlaceholder: "Sélectionner", privacyNotice: "En envoyant ce formulaire, vous acceptez que vos informations soient utilisées pour traiter votre demande de devis.", privacyLink: "Politique de confidentialité",
+    selectPlaceholder: "Sélectionner", privacyNotice: "En envoyant ce formulaire, vous acceptez que vos informations soient utilisées pour traiter votre commande ou votre demande de devis.", privacyLink: "Politique de confidentialité",
     submit: "Envoyer la demande", pending: "Envoi en cours…", success: "Merci ! Votre demande a été enregistrée et envoyée.", error: "Impossible de traiter la demande.", errorValidation: "Vérifiez les champs obligatoires.", errorDatabase: "La demande n'a pas pu être enregistrée. Réessayez plus tard.", errorEmail: "La demande est enregistrée, mais l'e-mail n'a pas pu être envoyé. Nous la traiterons dès que possible.", errorCaptcha: "La vérification anti-robot a échoué. Actualisez-la puis réessayez.", errorRateLimit: "Trop de demandes ont été envoyées. Réessayez dans une heure.",
   },
   faq: { title: "Questions fréquentes", items: [
@@ -113,7 +113,7 @@ const fr: Dictionary = {
     mission: "Offrir aux professionnels une chéchia de qualité, en grande quantité et à prix juste, directement du fabricant.",
     valuesEyebrow: "Nos valeurs", valuesTitle: "Ce qui nous guide",
     values: [
-      { title: "Qualité", body: "Un coton sélectionné et un contrôle à chaque étape pour une finition irréprochable sur chaque pièce." },
+      { title: "Qualité", body: "Un contrôle à chaque étape pour une finition irréprochable sur chaque pièce." },
       { title: "Capacité", body: "Une usine intégrée, dimensionnée pour les commandes en gros et le respect de vos délais." },
       { title: "Confiance", body: "Un partenaire B2B fiable, transparent et engagé sur le long terme." },
     ],

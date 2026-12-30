@@ -73,7 +73,7 @@ const en: Dictionary = {
       { title: "Factory prices", body: "Direct manufacturing with no middlemen, protecting your margins." },
       { title: "Consistent quality", body: "Quality control at every stage of manufacturing." },
       { title: "Worldwide export", body: "Stock in France and Egypt. Shipping by parcel or container, with the documents." },
-      { title: "Accessible minimum", body: "From 50 pieces wholesale, and by the piece in France." },
+      { title: "Low minimum order", body: "From 50 pieces wholesale, and by the piece in France." },
     ],
   },
   factory: {
@@ -87,7 +87,7 @@ const en: Dictionary = {
     productOptions: { band: "With band", crochet: "Full crochet (Al Baraka)", mixed: "Assortment" },
     quantityOptions: { "1-9": "1 to 9 pieces (retail)", "10-49": "10 to 49 pieces (retail)", "50": "50 pieces", "100": "100 pieces", "200": "200 pieces", "250": "250 pieces (pickup in Cairo)", "500": "500 pieces", "1000": "1,000 pieces", "1000+": "More than 1,000 pieces" },
     deliveryOptions: { france: "Delivery in France", "europe-americas": "Delivery in Europe or the Americas", cairo: "Pickup in Cairo", "africa-middle-east": "Africa or the Middle East (on request)" },
-    selectPlaceholder: "Select an option", privacyNotice: "By sending this form, you agree that your information may be used to process your quote request.", privacyLink: "Privacy policy",
+    selectPlaceholder: "Select an option", privacyNotice: "By sending this form, you agree that your information may be used to process your order or your quote request.", privacyLink: "Privacy policy",
     submit: "Send request", pending: "Sending…", success: "Thank you! Your request has been saved and emailed.", error: "We could not process your request.", errorValidation: "Check the required fields.", errorDatabase: "Your request could not be saved. Please try again later.", errorEmail: "Your request is saved, but the email could not be sent. We will process it as soon as possible.", errorCaptcha: "The anti-bot check failed. Refresh it and try again.", errorRateLimit: "Too many requests were sent. Please try again in one hour.",
   },
   faq: { title: "Frequently asked questions", items: [
@@ -106,7 +106,7 @@ const en: Dictionary = {
     mission: "To give professionals a quality chechia, in large quantities and at a fair price, straight from the manufacturer.",
     valuesEyebrow: "Our values", valuesTitle: "What drives us",
     values: [
-      { title: "Quality", body: "Selected cotton and control at every stage for a flawless finish on every piece." },
+      { title: "Quality", body: "Control at every stage for a flawless finish on every piece." },
       { title: "Capacity", body: "An integrated factory sized for wholesale orders and for meeting your deadlines." },
       { title: "Trust", body: "A reliable, transparent B2B partner committed for the long term." },
     ],

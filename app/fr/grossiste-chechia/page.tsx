@@ -3,7 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { SiteFooter, SiteHeader, WHATSAPP_URL } from "@/components/site-shell";
 import { getDictionary } from "@/lib/i18n";
-import { europeWholesaleRange, frenchRetailAnswer } from "@/lib/pricing";
+import { europeWholesaleRange, frenchRetailAnswer, withPrices } from "@/lib/pricing";
 import { getSiteUrl } from "@/lib/site-url";
 
 const SITE_URL = getSiteUrl();
@@ -214,6 +214,10 @@ export default async function GrossisteChechiaPage() {
                 de commander un coloris unique en grande quantité. Cette souplesse permet à une boutique de
                 démarrer sa vente en gros de chéchias sans investissement disproportionné. À mesure que vos
                 volumes augmentent, les conditions de la vente en gros s'adaptent en conséquence.
+              </p>
+              <p>
+                {withPrices("Tarifs de gros : de {wholesaleFrom} à {wholesaleTo} la pièce TTC selon la quantité, transport en plus.", "fr")}{" "}
+                <Link href="/fr#tarifs">Voir tous les tarifs</Link>
               </p>
             </div>
           </div>

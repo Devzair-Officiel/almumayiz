@@ -87,6 +87,7 @@ export function withPrices(text: string, locale: Locale) {
   const euros = (amount: number) => formatPrice(amount, "EUR", locale);
   const values: Record<string, string> = {
     wholesaleFrom: euros(europeWholesaleRange.low),
+    wholesaleTo: euros(europeWholesaleRange.high),
     retailFrom: euros(retail.tiers[1].unit),
     retailSingle: euros(retail.tiers[0].unit),
     retailDelivery: euros(retail.delivery),
