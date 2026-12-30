@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Grossiste chéchia & achat en gros | AL MUMAYIZ",
     description:
-      "Chéchias en gros pour professionnels : minimum 100 pièces, devis, échantillon, personnalisation et marque blanche selon projet.",
+      "Chéchias en gros pour professionnels : minimum 100 pièces et devis.",
     type: "website",
     url: `${SITE_URL}${PAGE_PATH}`,
     images: [{ url: `${SITE_URL}/images/brand/og-default.jpg`, alt: "Grossiste chéchia AL MUMAYIZ" }],
@@ -30,8 +30,6 @@ const reassurance = [
   "Commande minimum 100 pièces",
   "Vente en gros uniquement",
   "Grossiste et fabricant B2B",
-  "Échantillon possible avant commande",
-  "Personnalisation selon quantité et faisabilité",
 ];
 
 const pros = [
@@ -51,17 +49,13 @@ const pros = [
     label: "Distributeurs",
     desc: "Vous approvisionnez plusieurs points de vente et avez besoin d'un volume régulier avec une qualité constante d'une livraison à l'autre.",
   },
-  {
-    label: "Marque blanche / OEM",
-    desc: "Vous souhaitez commercialiser la chéchia sous votre propre identité. Étiquetage, emballage et options OEM étudiés selon quantité et faisabilité.",
-  },
 ];
 
 const processSteps = [
   "Indiquez vos modèles, coloris, tailles et quantités souhaitées via le formulaire de devis.",
   "AL MUMAYIZ examine la faisabilité de votre demande et revient vers vous pour toute précision nécessaire.",
   "Un devis professionnel est préparé et transmis selon votre projet, sans engagement de votre part.",
-  "La commande est confirmée après validation des informations et, si vous le souhaitez, réception d'un échantillon préalable.",
+  "La commande est confirmée après validation des informations.",
 ];
 
 const faqItems = [
@@ -71,19 +65,11 @@ const faqItems = [
   },
   {
     q: "AL MUMAYIZ vend-il aux particuliers ?",
-    a: "Non. AL MUMAYIZ est exclusivement orienté B2B. Nous travaillons avec les boutiques, revendeurs, importateurs, distributeurs et porteurs de projets OEM ou marque blanche.",
-  },
-  {
-    q: "Peut-on recevoir un échantillon avant de commander ?",
-    a: "Oui, un échantillon peut être envisagé pour vérifier le rendu, la taille, la couleur et les finitions avant de s'engager sur une commande en volume. Mentionnez votre besoin dans le formulaire de devis.",
-  },
-  {
-    q: "Peut-on personnaliser les chéchias ?",
-    a: "Certaines personnalisations peuvent être étudiées selon la quantité et la faisabilité : coloris spécifiques, broderie, étiquette à votre nom, emballage personnalisé ou fabrication en marque blanche OEM.",
+    a: "Non. AL MUMAYIZ est exclusivement orienté B2B. Nous travaillons avec les boutiques, revendeurs, importateurs et distributeurs.",
   },
   {
     q: "Comment demander un devis pour des chéchias en gros ?",
-    a: "Renseignez le formulaire de devis sur la page d'accueil en précisant les modèles souhaités, les quantités, les coloris et les éventuelles options de personnalisation. Nous vous répondons dans les meilleurs délais.",
+    a: "Renseignez le formulaire de devis sur la page d'accueil en précisant les modèles souhaités, les quantités et les coloris. Nous vous répondons dans les meilleurs délais.",
   },
   {
     q: "Quelle différence entre chéchia, chechia, chachia et chachiya ?",
@@ -241,7 +227,7 @@ export default async function GrossisteChechiaPage() {
           </div>
         </section>
 
-        {/* ── Processus + Échantillon + Personnalisation ── */}
+        {/* ── Processus + Régularité ── */}
         <section>
           <div className="page-shell content-stack">
             <div>
@@ -258,27 +244,12 @@ export default async function GrossisteChechiaPage() {
             </div>
 
             <div>
-              <h2>Échantillon, régularité et contrôle avant commande</h2>
+              <h2>Régularité et contrôle avant commande</h2>
               <p>
-                Avant de vous engager sur un volume important, vous pouvez demander un échantillon pour vérifier
-                le rendu, la matière, la taille, la couleur et les finitions. C'est une étape utile lors d'une
-                première commande de chéchias en gros ou lorsque vous testez un nouveau modèle. AL MUMAYIZ
-                s'engage sur la régularité des lots : les chéchias de votre deuxième commande doivent être
+                AL MUMAYIZ s'engage sur la régularité des lots : les chéchias de votre deuxième commande doivent être
                 identiques à celles de la première en termes de matière, de taille et de finition. Cette cohérence
                 est essentielle pour tout revendeur chéchia qui souhaite construire une offre stable et fidéliser
                 sa clientèle.
-              </p>
-            </div>
-
-            <div>
-              <h2>Personnalisation, OEM et marque blanche</h2>
-              <p>
-                Selon la quantité et la faisabilité, AL MUMAYIZ étudie les demandes de personnalisation : choix
-                de couleurs spécifiques, broderie, étiquetage à votre nom, emballage personnalisé ou fabrication
-                en marque blanche. Ces options permettent aux distributeurs et revendeurs de proposer une chéchia
-                personnalisée sous leur propre identité commerciale. Si vous avez un projet OEM ou une demande de
-                marque blanche, mentionnez-le dans votre demande de devis afin que nous puissions évaluer les
-                possibilités selon votre volume.
               </p>
             </div>
           </div>
@@ -305,7 +276,7 @@ export default async function GrossisteChechiaPage() {
             <div className="cta-box">
               <h2>Vous cherchez un grossiste chéchia pour votre boutique ?</h2>
               <p>
-                Indiquez vos quantités, modèles et options souhaitées. AL MUMAYIZ vous accompagne dans votre achat
+                Indiquez vos quantités et vos modèles souhaités. AL MUMAYIZ vous accompagne dans votre achat
                 de chéchias en gros avec une commande minimum de 100 pièces et un devis adapté à votre projet
                 professionnel.
               </p>
