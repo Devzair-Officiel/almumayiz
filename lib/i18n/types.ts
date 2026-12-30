@@ -32,8 +32,8 @@ export type Dictionary = {
     tier: string; tierLine: string; perUnit: string; tierCta: string;
     columns: { quantity: string; unit: string; total: string; discount: string };
     zones: {
-      europe: { tab: string; head: string; body: string; note: string };
-      cairo: { tab: string; head: string; body: string; note: string };
+      europe: { tab: string; name: string; head: string; body: string; note: string };
+      cairo: { tab: string; name: string; head: string; body: string; note: string };
       quote: { tab: string; head: string; body: string; cardTitle: string; cardBody: string; cta: string };
     };
   };

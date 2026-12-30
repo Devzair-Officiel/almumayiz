@@ -69,7 +69,7 @@ html:has(.drawer[open]) { overflow:hidden; scrollbar-gutter:stable; }
 .hero { padding-block:56px; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:48px; align-items:center; }
 .hero .eyebrow { margin-bottom:14px; }
 .hero-body { max-width:540px; margin:22px 0 28px; color:var(--text); font-size:17px; }
-.hero-actions { display:flex; flex-wrap:wrap; gap:12px; }.hero-actions .button { min-height:52px; }
+.hero-actions { display:flex; flex-wrap:wrap; gap:12px; }.hero-actions .button { min-height:52px; }.with-whatsapp .button-outline { gap:.35em; white-space:nowrap; }
 .hero-price { margin:22px 0 0; font-size:15px; }.hero-price strong { font-family:var(--serif); font-size:22px; line-height:1; }
 .hero-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
 .hero-grid img { width:100%; aspect-ratio:1; object-fit:cover; border-radius:16px; }
@@ -143,15 +143,21 @@ html:has(.drawer[open]) { overflow:hidden; scrollbar-gutter:stable; }
   .mobile-bar .button { flex:1; min-width:0; min-height:52px; padding:0 4px; font-size:14px; }
   .cookie-banner { bottom:var(--bar); width:100%; }.cookie-inner { border-radius:18px 18px 0 0; }
 }
+/* « Discuter sur WhatsApp » reste sur une ligne, à côté du premier bouton. */
+@media (max-width:700px) { .hero-actions.with-whatsapp { grid-template-columns:minmax(0,1fr) minmax(max-content,1fr); } }
+@media (max-width:440px) { .with-whatsapp .arrow { display:none; }.hero-actions.with-whatsapp .button { font-size:13.5px; } }
+@media (max-width:370px) { .hero-actions.with-whatsapp { gap:8px; }.hero-actions.with-whatsapp .button { font-size:12.5px; } }
 @media (max-width:480px) { .form-grid,.footer-main { grid-template-columns:minmax(0,1fr); }.quote-form { padding:20px 16px; } }
-@media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } *,.drawer::backdrop { transition:none!important; animation:none!important; } }
+@media (prefers-reduced-motion:reduce) { html,.pricing-zones { scroll-behavior:auto; } *,.drawer::backdrop { transition:none!important; animation:none!important; } }
 
 /* ── Tarifs ── */
 .pricing { padding-block:64px 80px; background:var(--brown-900); color:var(--paper); }
 .pricing .eyebrow { margin-bottom:8px; color:var(--amber); }
 .pricing .button { background:var(--amber); color:var(--brown-900); }
-.pricing-zones { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:32px; }
-.pricing-zones button { min-height:48px; padding:0 20px; border:1px solid var(--amber); border-radius:999px; background:transparent; color:var(--paper); font-size:14px; font-weight:800; cursor:pointer; }
+.pricing-zones-label { margin:36px 0 6px; font-size:16px; font-weight:800; }
+/* Une seule ligne : elle défile seule. La marge intérieure évite de couper le contour de focus. */
+.pricing-zones { display:flex; gap:8px; padding:6px; margin-inline:-6px; overflow-x:auto; overscroll-behavior-x:contain; scroll-behavior:smooth; scrollbar-width:none; }
+.pricing-zones button { flex:0 0 auto; min-height:48px; white-space:nowrap; padding:0 20px; border:1px solid var(--amber); border-radius:999px; background:transparent; color:var(--paper); font-size:14px; font-weight:800; cursor:pointer; }
 .pricing-zones button[aria-pressed="true"] { background:var(--amber); color:var(--brown-900); }
 .pricing-grid { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.3fr); gap:32px 48px; align-items:start; }
 .pricing-copy h3 { margin:18px 0 14px; font-size:16px; font-weight:800; }
@@ -160,12 +166,17 @@ html:has(.drawer[open]) { overflow:hidden; scrollbar-gutter:stable; }
 .pricing-card p { margin:0; color:var(--on-dark); font-size:14px; }
 .pricing-card strong { display:block; margin:4px 0; font-family:var(--font-serif,Georgia),serif; font-size:clamp(30px,4vw,36px); font-weight:700; line-height:1.15; }
 .pricing-card .button { margin-top:18px; }
-.pricing-table table { width:100%; border-collapse:collapse; border-radius:18px; overflow:hidden; background:var(--paper); color:var(--brown-900); }
-.pricing-table thead { background:var(--band); font-size:12px; letter-spacing:.08em; text-transform:uppercase; }
+.pricing-table caption { padding-bottom:12px; color:var(--paper); font-family:var(--serif); font-size:24px; font-weight:700; line-height:1.2; text-align:start; }
+.pricing-table table { width:100%; border-collapse:collapse; border-radius:18px; background:var(--paper); color:var(--brown-900); }
+.pricing-table thead { font-size:12px; letter-spacing:.08em; text-transform:uppercase; }
 .pricing-table th,.pricing-table td { padding:8px 14px; text-align:start; white-space:nowrap; }
-.pricing-table thead th { padding-block:16px; white-space:normal; }
-.pricing-table tbody tr { border-top:1px solid var(--rule); }
-.pricing-table tbody tr.selected { background:var(--selected); }
+.pricing-table thead th { padding-block:16px; background:var(--band); white-space:normal; }
+/* Coins arrondis sur les cellules : un overflow sur le tableau couperait aussi son titre. */
+.pricing-table thead th:first-child { border-start-start-radius:18px; }.pricing-table thead th:last-child { border-start-end-radius:18px; }
+.pricing-table tbody tr:last-child th { border-end-start-radius:18px; }.pricing-table tbody tr:last-child td:last-child { border-end-end-radius:18px; }
+.pricing-table tbody tr { border-top:1px solid var(--rule); cursor:pointer; }.pricing-table tbody tr>* { transition:background .2s; }
+@media (hover:hover) { .pricing-table tbody tr:not(.selected):hover>* { background:var(--band); } }
+.pricing-table tbody tr.selected>* { background:var(--selected); }
 .pricing-table tbody button { min-height:44px; padding:0; border:0; background:none; color:inherit; font-size:15px; font-weight:800; text-decoration:underline; text-underline-offset:4px; cursor:pointer; }
 .pricing-table td:nth-child(2) { font-family:var(--font-serif,Georgia),serif; font-size:24px; font-weight:700; }
 .pricing-table td:nth-child(4) { color:var(--accent); font-weight:800; }
@@ -181,3 +192,9 @@ html:has(.drawer[open]) { overflow:hidden; scrollbar-gutter:stable; }
 .retail-cards span { color:var(--muted); font-size:14px; }
 @media (max-width:780px) { .pricing-grid,.retail { grid-template-columns:minmax(0,1fr); } }
 @media (max-width:480px) { .pricing-table th,.pricing-table td { padding-inline:7px; }.pricing-table thead { font-size:11px; letter-spacing:.02em; }.pricing-table td { font-size:14px; }.pricing-table td:nth-child(2) { font-size:20px; }.pricing-table tbody button { font-size:14px; } }
+/* Petits écrans : le tableau en livres égyptiennes doit tenir sans être rogné. */
+@media (max-width:374px) { .pricing-table th,.pricing-table td { padding-inline:4px; }.pricing-table th:first-child { padding-inline-start:8px; } }
+@media (max-width:350px) { .pricing-table thead { font-size:10px; letter-spacing:0; }.pricing-table td,.pricing-table tbody button { font-size:13px; }.pricing-table td:nth-child(2) { font-size:18px; } }
+/* Le bouton suivant dépasse toujours un peu du bord de l'écran, quelle que soit la langue. */
+@media (max-width:600px) { .pricing-zones { margin-inline:-20px; padding-inline:20px; }.pricing-zones button { flex-basis:42%; padding-inline:10px; } }
+@media (max-width:480px) { .pricing-zones button { flex-basis:74%; } }

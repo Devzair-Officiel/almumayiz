@@ -41,17 +41,17 @@ const en: Dictionary = {
     alts: { bandeau: "Men's chechia with band, {name}", crochet: "Men's crochet chechia, {name}" },
   },
   pricing: {
-    eyebrow: "Factory prices", title: "Wholesale chechia prices", zonesLabel: "Delivery area", pieces: "{n} pieces",
+    eyebrow: "Factory prices", title: "Wholesale chechia prices", zonesLabel: "Choose your destination", pieces: "{n} pieces",
     tier: "Your tier", tierLine: "{quantity}: {total}", perUnit: "i.e. {price} per piece", tierCta: "Request this quote",
     columns: { quantity: "Quantity", unit: "Price / piece", total: "Total", discount: "Discount" },
     zones: {
       europe: {
-        tab: "Europe & Americas", head: "Europe and the Americas · prices include VAT · shipping not included",
+        tab: "Europe & Americas", name: "Europe and the Americas", head: "Europe and the Americas · prices include VAT · shipping not included",
         body: "The larger the quantity, the lower the price per piece. Lots with assorted colours, styles and sizes, or made up to your request.",
         note: "Prices include VAT, shipping is extra. In France: {deliveryMin} to {deliveryMax} for {deliveryMinQuantity} to {deliveryMaxQuantity} pieces, depending on the quantity.",
       },
       cairo: {
-        tab: "Pickup in Cairo", head: "Pickup in Cairo · in Egyptian pounds · no delivery charge",
+        tab: "Pickup in Cairo", name: "Pickup in Cairo", head: "Pickup in Cairo · in Egyptian pounds · no delivery charge",
         body: "You collect the order on site, in Cairo. From 100 pieces, in assorted lots or made up to your request.",
         note: "On-site pickup only.",
       },

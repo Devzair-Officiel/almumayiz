@@ -134,10 +134,10 @@ export default async function FabricantChechiaPage() {
                 un fabricant de chéchias pour des commandes en gros, avec un minimum de 50 pièces et un
                 devis adapté au projet.
               </p>
-              <div className="hero-actions">
+              <div className="hero-actions with-whatsapp">
                 <a className="button button-primary" href="/fr#contact">Demander un devis</a>
                 <a className="button button-outline" href={WHATSAPP_URL} target="_blank" rel="noreferrer">
-                  {copy.hero.whatsapp} ↗
+                  {copy.hero.whatsapp}<span className="arrow" aria-hidden="true">↗</span>
                 </a>
               </div>
             </div>
@@ -303,10 +303,10 @@ export default async function FabricantChechiaPage() {
                 votre approvisionnement en chéchias en gros avec une commande minimum de 50 pièces et
                 un devis adapté à votre projet professionnel.
               </p>
-              <div className="hero-actions">
+              <div className="hero-actions with-whatsapp">
                 <a className="button button-primary" href="/fr#contact">Demander un devis</a>
                 <a className="button button-outline" href={WHATSAPP_URL} target="_blank" rel="noreferrer">
-                  {copy.hero.whatsapp} ↗
+                  {copy.hero.whatsapp}<span className="arrow" aria-hidden="true">↗</span>
                 </a>
               </div>
             </div>

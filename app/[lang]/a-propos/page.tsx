@@ -99,9 +99,9 @@ export default async function AboutPage({ params }: { params: Promise<{ lang: st
           <div className="page-shell">
             <h2>{t.ctaTitle}</h2>
             <p>{t.ctaSub}</p>
-            <div className="hero-actions">
+            <div className="hero-actions with-whatsapp">
               <a className="button button-primary" href={`/${lang}#contact`}>{copy.hero.quote}</a>
-              <a className="button button-outline" href={WHATSAPP_URL} target="_blank" rel="noreferrer">{copy.hero.whatsapp} ↗</a>
+              <a className="button button-outline" href={WHATSAPP_URL} target="_blank" rel="noreferrer">{copy.hero.whatsapp}<span className="arrow" aria-hidden="true">↗</span></a>
             </div>
           </div>
         </section>

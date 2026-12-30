@@ -48,17 +48,17 @@ const fr: Dictionary = {
     alts: { bandeau: "Chéchia homme à bandeau, coloris {name}", crochet: "Chéchia homme au crochet, coloris {name}" },
   },
   pricing: {
-    eyebrow: "Prix d'usine", title: "Tarifs de gros des chéchias", zonesLabel: "Zone de livraison", pieces: "{n} pièces",
+    eyebrow: "Prix d'usine", title: "Tarifs de gros des chéchias", zonesLabel: "Choisissez votre destination", pieces: "{n} pièces",
     tier: "Votre palier", tierLine: "{quantity} : {total}", perUnit: "soit {price} la pièce", tierCta: "Demander ce devis",
     columns: { quantity: "Quantité", unit: "Prix / pièce", total: "Total", discount: "Remise" },
     zones: {
       europe: {
-        tab: "Europe & Amérique", head: "Europe et Amérique · prix TTC · frais de transport en sus",
+        tab: "Europe & Amérique", name: "Europe et Amérique", head: "Europe et Amérique · prix TTC · frais de transport en sus",
         body: "Plus la quantité est grande, plus le prix à la pièce baisse. Lots assortis en couleurs, modèles et tailles, ou composition à votre demande.",
         note: "Prix TTC, transport en plus. En France : de {deliveryMinNumber} à {deliveryMax} pour {deliveryMinQuantity} à {deliveryMaxQuantity} pièces, selon la quantité.",
       },
       cairo: {
-        tab: "Retrait au Caire", head: "Retrait au Caire · en livres égyptiennes · sans frais de livraison",
+        tab: "Retrait au Caire", name: "Retrait au Caire", head: "Retrait au Caire · en livres égyptiennes · sans frais de livraison",
         body: "Vous récupérez la commande sur place, au Caire. À partir de 100 pièces, en lots assortis ou à votre demande.",
         note: "Retrait sur place uniquement.",
       },
