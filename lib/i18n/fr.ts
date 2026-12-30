@@ -4,7 +4,7 @@ const fr: Dictionary = {
   localeName: "Français", direction: "ltr",
   metadata: {
     title: "AL-MUMAYYIZ Chéchia : grossiste et fabricant en Égypte",
-    description: "Chéchias pour homme en gros, fabriquées en Égypte par AL-MUMAYYIZ (Al Mumayiz). Prix d'usine et expédition à l'international.",
+    description: "Chéchias pour homme fabriquées en Égypte par AL-MUMAYYIZ (Al Mumayiz). En gros dès 50 pièces, au détail en France dès 1 pièce.",
   },
   nav: {
     home: "Accueil", collection: "Collection", wholesale: "Tarifs de gros", retail: "Au détail", blog: "Blog", quote: "Demander un devis", about: "À propos",

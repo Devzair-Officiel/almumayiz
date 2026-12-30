@@ -3,13 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import { SiteFooter, SiteHeader, WHATSAPP_URL } from "@/components/site-shell";
 import { getDictionary } from "@/lib/i18n";
+import { europeWholesaleRange, frenchRetailAnswer } from "@/lib/pricing";
 import { getSiteUrl } from "@/lib/site-url";
 
 const SITE_URL = getSiteUrl();
 const PAGE_PATH = "/fr/grossiste-chechia";
 const TITLE = "Grossiste chéchia & achat en gros | AL-MUMAYYIZ";
 const DESCRIPTION =
-  "Achetez vos chéchias en gros avec AL-MUMAYYIZ : grossiste et fabricant B2B pour boutiques, revendeurs et importateurs. Minimum 100 pièces.";
+  "Achetez vos chéchias en gros avec AL-MUMAYYIZ : grossiste et fabricant B2B pour boutiques, revendeurs et importateurs. Minimum 50 pièces.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -18,7 +19,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Grossiste chéchia & achat en gros | AL-MUMAYYIZ",
     description:
-      "Chéchias en gros pour professionnels : minimum 100 pièces et devis.",
+      "Chéchias en gros pour professionnels : minimum 50 pièces et devis.",
     type: "website",
     url: `${SITE_URL}${PAGE_PATH}`,
     images: [{ url: `${SITE_URL}/images/brand/og-default.jpg`, alt: "Grossiste chéchia AL-MUMAYYIZ" }],
@@ -27,8 +28,8 @@ export const metadata: Metadata = {
 };
 
 const reassurance = [
-  "Commande minimum 100 pièces",
-  "Vente en gros uniquement",
+  "Gros dès 50 pièces",
+  "Détail en France dès 1 pièce",
   "Grossiste et fabricant B2B",
 ];
 
@@ -61,11 +62,11 @@ const processSteps = [
 const faqItems = [
   {
     q: "Quelle est la commande minimum pour acheter des chéchias en gros ?",
-    a: "La commande minimum chez AL-MUMAYYIZ est de 100 pièces. Ce minimum s'applique à l'ensemble de la commande, avec la possibilité de répartir sur plusieurs coloris ou modèles.",
+    a: "La commande minimum chez AL-MUMAYYIZ est de 50 pièces en gros. Ce minimum s'applique à l'ensemble de la commande, avec la possibilité de répartir sur plusieurs coloris ou modèles.",
   },
   {
     q: "AL-MUMAYYIZ vend-il aux particuliers ?",
-    a: "Non. AL-MUMAYYIZ est exclusivement orienté B2B. Nous travaillons avec les boutiques, revendeurs, importateurs et distributeurs.",
+    a: frenchRetailAnswer(),
   },
   {
     q: "Comment demander un devis pour des chéchias en gros ?",
@@ -73,7 +74,7 @@ const faqItems = [
   },
   {
     q: "Quelle différence entre chéchia, chechia, chachia et chachiya ?",
-    a: "Ces quatre orthographes désignent le même couvre-chef traditionnel à fond plat. Les variantes dépendent de la langue de référence, de la région ou de l'usage courant. Chez AL-MUMAYYIZ, le terme retenu est « chéchia ».",
+    a: "Ces quatre orthographes désignent la même coiffe : une calotte sans bord, portée sur le sommet de la tête. Sa forme varie selon les traditions. Nos modèles sont arrondis, tricotés au crochet, avec ou sans bandeau. Nous écrivons « chéchia ».",
   },
 ];
 
@@ -92,20 +93,27 @@ const jsonLd = [
     name: "AL-MUMAYYIZ",
     url: SITE_URL,
     description:
-      "Grossiste, fabricant et fournisseur B2B de chéchias en gros. Usine de production en Égypte. Commande minimum 100 pièces. Vente en gros exclusivement.",
+      "Grossiste, fabricant et fournisseur B2B de chéchias en gros. Usine de production en Égypte. Gros dès 50 pièces, détail en France dès 1 pièce.",
   },
   {
     "@context": "https://schema.org",
     "@type": "Service",
     name: "Vente en gros de chéchias",
     description:
-      "Service B2B de vente en gros de chéchias tricotées. Commande minimum 100 pièces. Devis sur demande. Disponible pour boutiques, revendeurs, importateurs et distributeurs.",
+      "Service B2B de vente en gros de chéchias tricotées. Commande minimum 50 pièces. Devis sur demande. Disponible pour boutiques, revendeurs, importateurs et distributeurs.",
     provider: {
       "@type": "Organization",
       name: "AL-MUMAYYIZ",
       url: SITE_URL,
     },
     serviceType: "Vente en gros",
+    offers: {
+      "@type": "AggregateOffer",
+      priceCurrency: "EUR",
+      lowPrice: europeWholesaleRange.low.toFixed(2),
+      highPrice: europeWholesaleRange.high.toFixed(2),
+      offerCount: europeWholesaleRange.count,
+    },
   },
   {
     "@context": "https://schema.org",
@@ -139,7 +147,7 @@ export default async function GrossisteChechiaPage() {
               <h1>Grossiste chéchia pour professionnels</h1>
               <p className="hero-body">
                 AL-MUMAYYIZ accompagne les boutiques, revendeurs, importateurs et distributeurs dans l'achat de
-                chéchias en gros, avec une commande minimum de 100 pièces, un devis adapté et un suivi professionnel.
+                chéchias en gros, avec une commande minimum de 50 pièces, un devis adapté et un suivi professionnel.
               </p>
               <div className="hero-actions">
                 <a className="button button-primary" href="/fr#contact">Demander un devis</a>
@@ -179,7 +187,7 @@ export default async function GrossisteChechiaPage() {
                 une sélection régulière à votre clientèle. Que vous gériez une boutique islamique, une boutique
                 en ligne ou un réseau de distribution, AL-MUMAYYIZ vous propose la chéchia homme en gros adaptée
                 à vos volumes : modèles tricotés en coton, disponibles en plusieurs coloris et tailles. En tant
-                que fournisseur chéchia spécialisé, nous travaillons exclusivement avec des professionnels.
+                que fournisseur chéchia spécialisé, nous vendons en gros dès 50 pièces, et au détail en France dès 1 pièce.
               </p>
             </div>
 
@@ -198,9 +206,9 @@ export default async function GrossisteChechiaPage() {
             </div>
 
             <div>
-              <h2>Une commande minimum claire à partir de 100 pièces</h2>
+              <h2>Une commande minimum claire à partir de 50 pièces</h2>
               <p>
-                La commande minimum est de 100 pièces. Ce seuil est pensé pour convenir aussi bien à une première
+                La commande minimum en gros est de 50 pièces. Ce seuil est pensé pour convenir aussi bien à une première
                 mise en rayon qu'à un test de marché ou à un réassort régulier. Vous pouvez répartir vos quantités
                 sur plusieurs coloris afin de tester ce qui correspond le mieux à vos clients, sans être contraint
                 de commander un coloris unique en grande quantité. Cette souplesse permet à une boutique de
@@ -277,7 +285,7 @@ export default async function GrossisteChechiaPage() {
               <h2>Vous cherchez un grossiste chéchia pour votre boutique ?</h2>
               <p>
                 Indiquez vos quantités et vos modèles souhaités. AL-MUMAYYIZ vous accompagne dans votre achat
-                de chéchias en gros avec une commande minimum de 100 pièces et un devis adapté à votre projet
+                de chéchias en gros avec une commande minimum de 50 pièces et un devis adapté à votre projet
                 professionnel.
               </p>
               <div className="hero-actions">

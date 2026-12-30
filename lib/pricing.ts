@@ -76,6 +76,12 @@ export function getTierRows({ currency, tiers }: { currency: Currency; tiers: re
   });
 }
 
+/** Réponse à « vend aux particuliers ? », commune aux pages françaises grossiste et fabricant. */
+export const frenchRetailAnswer = () => withPrices(
+  "Oui, en France : {retailSingle} la pièce de 1 à 9 pièces, {retailFrom} de 10 à 49, livraison {retailDelivery}. Commande par WhatsApp ou par le formulaire.",
+  "fr",
+);
+
 /** Remplace {wholesaleFrom}, {retailDelivery}… dans un texte par les prix ci-dessus. */
 export function withPrices(text: string, locale: Locale) {
   const euros = (amount: number) => formatPrice(amount, "EUR", locale);

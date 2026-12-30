@@ -2,7 +2,7 @@ import type { Dictionary } from "./types";
 
 const en: Dictionary = {
   localeName: "English", direction: "ltr",
-  metadata: { title: "AL-MUMAYYIZ Chechia: Wholesaler and Manufacturer in Egypt", description: "Men's chechia manufacturer and wholesaler in Egypt. Factory prices and worldwide export." },
+  metadata: { title: "AL-MUMAYYIZ Chechia: Wholesaler and Manufacturer in Egypt", description: "Men's chechia caps made in Egypt by AL-MUMAYYIZ (Al Mumayiz). Wholesale from 50 pieces, retail in France from 1 piece." },
   nav: {
     home: "Home", collection: "Collection", wholesale: "Wholesale prices", retail: "Retail", blog: "Blog", quote: "Request a quote", about: "About",
     menu: "Main menu", openMenu: "Open menu", closeMenu: "Close menu", quickActions: "Quick actions", barWholesale: "Wholesale", barRetail: "Retail",

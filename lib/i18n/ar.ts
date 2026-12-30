@@ -2,7 +2,7 @@ import type { Dictionary } from "./types";
 
 const ar: Dictionary = {
   localeName: "العربية", direction: "rtl",
-  metadata: { title: "المميز للشاشية: تاجر جملة ومصنع في مصر", description: "مصنع وتاجر جملة للشاشيات الرجالية في مصر، مع أسعار المصنع والتصدير إلى جميع أنحاء العالم." },
+  metadata: { title: "المميز للشاشية: تاجر جملة ومصنع في مصر", description: "شاشيات رجالية تصنعها المميز (AL-MUMAYYIZ) في مصر. بالجملة ابتداءً من 50 قطعة، وبالتجزئة في فرنسا ابتداءً من قطعة واحدة." },
   nav: {
     home: "الرئيسية", collection: "التشكيلة", wholesale: "أسعار الجملة", retail: "التجزئة", blog: "المدونة", quote: "اطلب عرض سعر", about: "من نحن",
     menu: "القائمة الرئيسية", openMenu: "فتح القائمة", closeMenu: "إغلاق القائمة", quickActions: "إجراءات سريعة", barWholesale: "الجملة", barRetail: "التجزئة",

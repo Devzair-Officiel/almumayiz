@@ -24,7 +24,7 @@ const siteIdentity = {
   alternateName: ["AL MUMAYIZ", "Al-Mumayiz", "Almumayyiz", "Almumayiz", "AL-MUMAYYIZ Chéchia", "المميز"],
   url: `${getSiteUrl()}/`,
 };
-const jsonLd = [
+const identityJsonLd = [
   { "@context": "https://schema.org", "@type": "WebSite", ...siteIdentity },
   { "@context": "https://schema.org", "@type": "Organization", ...siteIdentity },
 ];
@@ -182,6 +182,15 @@ export default async function HomePage({ params }: { params: Promise<{ lang: str
   const { lang } = await params;
   if (!isLocale(lang)) notFound();
   const copy = await getDictionary(lang);
+  const jsonLd = [
+    ...(lang === "fr" ? identityJsonLd : []),
+    {
+      "@context": "https://schema.org", "@type": "FAQPage",
+      mainEntity: copy.faq.items.map(({ question, answer }) => ({
+        "@type": "Question", name: question, acceptedAnswer: { "@type": "Answer", text: answer },
+      })),
+    },
+  ];
   return (
     <>
       <SiteHeader locale={lang} copy={copy} />
@@ -199,7 +208,7 @@ export default async function HomePage({ params }: { params: Promise<{ lang: str
         <Faq copy={copy} />
       </main>
       <SiteFooter locale={lang} copy={copy} />
-      {lang === "fr" && jsonLd.map((item) => <script key={item["@type"]} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(item).replace(/</g, "\\u003c") }} />)}
+      {jsonLd.map((item) => <script key={item["@type"]} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(item).replace(/</g, "\\u003c") }} />)}
     </>
   );
 }
