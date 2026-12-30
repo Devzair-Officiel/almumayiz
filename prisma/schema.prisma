@@ -24,6 +24,7 @@ model QuoteRequest {
   phone     String?
   product   String?
   quantity  String
+  delivery  String?
   message   String?
   locale    String   @default("fr")
   ipHash    String?
@@ -63,7 +64,7 @@ model Article {
   seoDescription String?
   seoKeywords    String?
   canonicalUrl   String?
-  author         String        @default("AL MUMAYIZ")
+  author         String        @default("AL-MUMAYYIZ")
   status         ArticleStatus @default(DRAFT)
   publishedAt    DateTime?
   createdAt      DateTime      @default(now())

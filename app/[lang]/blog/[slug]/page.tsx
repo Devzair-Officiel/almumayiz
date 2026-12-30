@@ -2,10 +2,11 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArticleCard, BlogFooter, BlogHeader } from "@/components/blog-shell";
+import { ArticleCard } from "@/components/blog-shell";
+import { SiteFooter, SiteHeader } from "@/components/site-shell";
 import { getPublishedArticle, listPublishedArticles } from "@/lib/articles";
 import { blogCopy } from "@/lib/blog-copy";
-import { isLocale } from "@/lib/i18n";
+import { getDictionary, isLocale } from "@/lib/i18n";
 import { getSiteUrl } from "@/lib/site-url";
 import { markdownToHtml, readingTime } from "@/lib/markdown";
 
@@ -56,6 +57,7 @@ export default async function ArticlePage({ params }: Props) {
     .filter((item) => item.id !== article.id)
     .slice(0, 3);
   const t = blogCopy[lang];
+  const copy = await getDictionary(lang);
   const baseUrl = getSiteUrl();
   const dateLocale = lang === "ar" ? "ar-EG" : lang;
 
@@ -74,7 +76,7 @@ export default async function ArticlePage({ params }: Props) {
 
   return (
     <>
-      <BlogHeader locale={lang} />
+      <SiteHeader locale={lang} copy={copy} />
       <main>
         <article className="blog-article">
           <header className="article-hero page-shell">
@@ -135,7 +137,7 @@ export default async function ArticlePage({ params }: Props) {
           </section>
         )}
       </main>
-      <BlogFooter locale={lang} />
+      <SiteFooter locale={lang} copy={copy} />
     </>
   );
 }

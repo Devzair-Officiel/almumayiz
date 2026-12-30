@@ -3,13 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import { SiteFooter, SiteHeader, WHATSAPP_URL } from "@/components/site-shell";
 import { getDictionary } from "@/lib/i18n";
+import { frenchRetailAnswer } from "@/lib/pricing";
 import { getSiteUrl } from "@/lib/site-url";
 
 const SITE_URL = getSiteUrl();
 const PAGE_PATH = "/fr/fabricant-chechia";
 const TITLE = "Fabricant chéchia pour professionnels | AL-MUMAYYIZ";
 const DESCRIPTION =
-  "AL-MUMAYYIZ accompagne les professionnels dans la fabrication et l'achat de chéchias en gros. Commande minimum 100 pièces et devis.";
+  "AL-MUMAYYIZ accompagne les professionnels dans la fabrication et l'achat de chéchias en gros. Commande minimum 50 pièces et devis.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -18,7 +19,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Fabricant chéchia pour professionnels | AL-MUMAYYIZ",
     description:
-      "Fabrication de chéchias en gros pour boutiques, revendeurs, importateurs et distributeurs. Minimum 100 pièces et devis.",
+      "Fabrication de chéchias en gros pour boutiques, revendeurs, importateurs et distributeurs. Minimum 50 pièces et devis.",
     type: "website",
     url: `${SITE_URL}${PAGE_PATH}`,
     images: [{ url: `${SITE_URL}/images/brand/og-default.jpg`, alt: "Fabricant chéchia AL-MUMAYYIZ" }],
@@ -28,7 +29,7 @@ export const metadata: Metadata = {
 
 const reassurance = [
   "Fabricant et fournisseur B2B",
-  "Commande minimum 100 pièces",
+  "Gros dès 50 pièces",
   "Production pensée pour les professionnels",
 ];
 
@@ -60,11 +61,11 @@ const processSteps = [
 const faqItems = [
   {
     q: "Quelle est la commande minimum pour une fabrication de chéchias ?",
-    a: "La commande minimum chez AL-MUMAYYIZ est de 100 pièces. Ce seuil s'applique à l'ensemble de la commande, avec la possibilité de répartir sur plusieurs coloris ou modèles selon votre projet.",
+    a: "La commande minimum chez AL-MUMAYYIZ est de 50 pièces en gros. Ce seuil s'applique à l'ensemble de la commande, avec la possibilité de répartir sur plusieurs coloris ou modèles selon votre projet.",
   },
   {
     q: "AL-MUMAYYIZ vend-il aux particuliers ?",
-    a: "Non. AL-MUMAYYIZ est exclusivement orienté B2B. Nous travaillons avec des boutiques, revendeurs, importateurs et distributeurs.",
+    a: frenchRetailAnswer(),
   },
   {
     q: "Quelle différence entre fabricant, grossiste et fournisseur de chéchias ?",
@@ -87,14 +88,14 @@ const jsonLd = [
     name: "AL-MUMAYYIZ",
     url: SITE_URL,
     description:
-      "Fabricant, grossiste et fournisseur B2B de chéchias. Usine de production en Égypte. Commande minimum 100 pièces. Vente en gros exclusivement pour les professionnels.",
+      "Fabricant, grossiste et fournisseur B2B de chéchias. Usine de production en Égypte. Gros dès 50 pièces, détail en France dès 1 pièce.",
   },
   {
     "@context": "https://schema.org",
     "@type": "Service",
     name: "Fabrication et fourniture de chéchias en gros",
     description:
-      "Service B2B de fabrication et de vente en gros de chéchias tricotées. Commande minimum 100 pièces. Devis sur demande. Accessible aux boutiques, revendeurs, importateurs et distributeurs.",
+      "Service B2B de fabrication et de vente en gros de chéchias tricotées. Commande minimum 50 pièces. Devis sur demande. Accessible aux boutiques, revendeurs, importateurs et distributeurs.",
     provider: { "@type": "Organization", name: "AL-MUMAYYIZ", url: SITE_URL },
     serviceType: "Fabrication en gros",
   },
@@ -130,13 +131,13 @@ export default async function FabricantChechiaPage() {
               <h1>Fabricant chéchia pour professionnels</h1>
               <p className="hero-body">
                 AL-MUMAYYIZ accompagne les boutiques, revendeurs, importateurs et distributeurs qui recherchent
-                un fabricant de chéchias pour des commandes en gros, avec un minimum de 100 pièces et un
+                un fabricant de chéchias pour des commandes en gros, avec un minimum de 50 pièces et un
                 devis adapté au projet.
               </p>
-              <div className="hero-actions">
-                <a className="button button-gold" href="/fr#contact">Demander un devis</a>
+              <div className="hero-actions with-whatsapp">
+                <a className="button button-primary" href="/fr#contact">Demander un devis</a>
                 <a className="button button-outline" href={WHATSAPP_URL} target="_blank" rel="noreferrer">
-                  {copy.hero.whatsapp} ↗
+                  {copy.hero.whatsapp}<span className="arrow" aria-hidden="true">↗</span>
                 </a>
               </div>
             </div>
@@ -169,7 +170,7 @@ export default async function FabricantChechiaPage() {
               <h2>Un fabricant de chéchias pour les professionnels</h2>
               <p>
                 Cette page s'adresse aux professionnels qui souhaitent s'approvisionner auprès d'un fabricant
-                ou partenaire de production, et non acheter à l'unité. Travailler directement avec un fabricant
+                ou partenaire de production. Travailler directement avec un fabricant
                 de chéchias signifie traiter à la source, sans intermédiaire : vous accédez à la production
                 elle-même, à ses contraintes réelles et à la régularité
                 que seul un fabricant peut garantir d'une commande à l'autre. AL-MUMAYYIZ produit les chéchias
@@ -209,11 +210,11 @@ export default async function FabricantChechiaPage() {
             </div>
 
             <div>
-              <h2>Commande minimum à partir de 100 pièces</h2>
+              <h2>Commande minimum à partir de 50 pièces</h2>
               <p>
-                Le minimum de commande est fixé à 100 pièces. Ce seuil est calibré pour les professionnels
+                Le minimum de commande en gros est fixé à 50 pièces. Ce seuil est calibré pour les professionnels
                 qui veulent tester une gamme, constituer un stock de départ ou préparer un réassort sans
-                s'engager sur des volumes disproportionnés. Vous pouvez répartir les 100 pièces sur plusieurs
+                s'engager sur des volumes disproportionnés. Vous pouvez répartir les 50 pièces sur plusieurs
                 coloris ou modèles selon vos besoins, ce qui permet de diversifier votre offre dès la
                 première commande.
               </p>
@@ -299,13 +300,13 @@ export default async function FabricantChechiaPage() {
               <h2>Vous cherchez un fabricant de chéchias pour votre projet ?</h2>
               <p>
                 Indiquez vos modèles et quantités souhaités. AL-MUMAYYIZ vous accompagne dans
-                votre approvisionnement en chéchias en gros avec une commande minimum de 100 pièces et
+                votre approvisionnement en chéchias en gros avec une commande minimum de 50 pièces et
                 un devis adapté à votre projet professionnel.
               </p>
-              <div className="hero-actions">
-                <a className="button button-gold" href="/fr#contact">Demander un devis</a>
+              <div className="hero-actions with-whatsapp">
+                <a className="button button-primary" href="/fr#contact">Demander un devis</a>
                 <a className="button button-outline" href={WHATSAPP_URL} target="_blank" rel="noreferrer">
-                  {copy.hero.whatsapp} ↗
+                  {copy.hero.whatsapp}<span className="arrow" aria-hidden="true">↗</span>
                 </a>
               </div>
             </div>

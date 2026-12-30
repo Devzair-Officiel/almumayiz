@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { getDictionary, isLocale, locales } from "@/lib/i18n";
 import { getSiteUrl } from "@/lib/site-url";
 import { CookieBanner } from "@/components/cookie-banner";
+import { fontVariables } from "@/lib/fonts";
 import "../globals.css";
 
 export function generateStaticParams() {
@@ -29,7 +30,7 @@ export default async function LocaleLayout({ children, params }: LocaleLayoutPro
   if (!isLocale(lang)) notFound();
   const dictionary = await getDictionary(lang);
   return (
-    <html lang={lang} dir={dictionary.direction}>
+    <html lang={lang} dir={dictionary.direction} className={fontVariables}>
       <body>
         {children}
         <CookieBanner locale={lang} />

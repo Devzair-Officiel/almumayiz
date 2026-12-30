@@ -77,9 +77,8 @@ export default async function AboutPage({ params }: { params: Promise<{ lang: st
             <p className="eyebrow">{t.valuesEyebrow}</p>
             <h2>{t.valuesTitle}</h2>
             <div className="feature-grid">
-              {t.values.map((item, index) => (
+              {t.values.map((item) => (
                 <article key={item.title}>
-                  <span>{String(index + 1).padStart(2, "0")}</span>
                   <h3>{item.title}</h3>
                   <p>{item.body}</p>
                 </article>
@@ -100,9 +99,9 @@ export default async function AboutPage({ params }: { params: Promise<{ lang: st
           <div className="page-shell">
             <h2>{t.ctaTitle}</h2>
             <p>{t.ctaSub}</p>
-            <div className="hero-actions">
-              <a className="button button-gold" href={`/${lang}#contact`}>{copy.hero.quote}</a>
-              <a className="button button-outline" href={WHATSAPP_URL} target="_blank" rel="noreferrer">{copy.hero.whatsapp} ↗</a>
+            <div className="hero-actions with-whatsapp">
+              <a className="button button-primary" href={`/${lang}#contact`}><span className="label-long">{copy.hero.quote}</span><span className="label-short">{copy.hero.quoteShort}</span></a>
+              <a className="button button-outline" href={WHATSAPP_URL} target="_blank" rel="noreferrer">{copy.hero.whatsapp}<span className="arrow" aria-hidden="true">↗</span></a>
             </div>
           </div>
         </section>

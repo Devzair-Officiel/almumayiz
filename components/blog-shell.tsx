@@ -3,46 +3,6 @@ import Link from "next/link";
 import { blogCopy } from "@/lib/blog-copy";
 import type { Locale } from "@/lib/i18n";
 
-export function BlogHeader({ locale }: { locale: Locale }) {
-  const t = blogCopy[locale];
-  return (
-    <header className="blog-header page-shell">
-      <Link href={`/${locale}`} className="blog-logo">
-        <Image
-          src="/images/brand/wordmark.webp"
-          width={661}
-          height={134}
-          alt="AL-MUMAYYIZ"
-          loading="eager"
-        />
-      </Link>
-      <nav>
-        <Link href={`/${locale}`}>{t.home}</Link>
-        <Link href={`/${locale}/blog`}>{t.blog}</Link>
-        <Link className="button button-dark" href={`/${locale}#contact`}>{t.contact}</Link>
-      </nav>
-    </header>
-  );
-}
-
-export function BlogFooter({ locale }: { locale: Locale }) {
-  return (
-    <footer className="blog-footer">
-      <div className="page-shell">
-        <span>© {new Date().getFullYear()} AL-MUMAYYIZ</span>
-        <div>
-          <Link href={`/${locale}/mentions-legales`}>
-            {locale === "fr" ? "Mentions légales" : locale === "en" ? "Legal notice" : "الإشعار القانوني"}
-          </Link>
-          <Link href={`/${locale}/confidentialite`}>
-            {locale === "fr" ? "Confidentialité" : locale === "en" ? "Privacy" : "الخصوصية"}
-          </Link>
-        </div>
-      </div>
-    </footer>
-  );
-}
-
 export function ArticleCard({
   article,
   locale,

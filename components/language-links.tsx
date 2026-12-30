@@ -10,7 +10,8 @@ function getTargetPath(pathname: string, target: string): string {
   if (FR_ONLY_PREFIXES.some((prefix) => pathname.startsWith(prefix))) {
     return `/${target}`;
   }
-  return pathname.replace(/^\/(fr|en|ar)/, `/${target}`);
+  // Un article n'existe que dans sa langue : on renvoie vers la liste du blog.
+  return pathname.replace(/^(\/\w+\/blog)\/.+$/, "$1").replace(/^\/(fr|en|ar)/, `/${target}`);
 }
 
 export function LanguageLinks({ locale }: { locale: Locale }) {
