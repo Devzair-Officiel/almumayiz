@@ -17,10 +17,13 @@ const contentSecurityPolicy = [
 
 const nextConfig: NextConfig = {
   output: "standalone",
+  // AGENTS.md est tenu à la main : next dev ne doit pas le réécrire.
+  agentRules: false,
   outputFileTracingIncludes: {
     "*": ["./app/generated/prisma/**/*"],
   },
   experimental: {
+    agentUpgrade: false,
     serverActions: {
       bodySizeLimit: "10mb",
     },
