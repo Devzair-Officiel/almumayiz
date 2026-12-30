@@ -29,7 +29,7 @@ Exemple de corps JSON pour une création :
   "content": "## Bien définir votre besoin\n\nLe contenu de l’article est rédigé en Markdown et doit contenir au moins cinquante caractères.",
   "coverImage": "/uploads/articles/nom-image.webp",
   "seoTitle": "Choisir une chéchia en gros | Guide B2B",
-  "seoDescription": "Découvrez les critères de qualité, quantités et personnalisation pour vos commandes de chéchias en gros.",
+  "seoDescription": "Découvrez les critères de qualité et de quantité pour vos commandes de chéchias en gros.",
   "seoKeywords": "chéchia en gros, fabricant de chéchias, fournisseur B2B",
   "canonicalUrl": null,
   "author": "AL MUMAYIZ",

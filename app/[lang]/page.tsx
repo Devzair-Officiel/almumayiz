@@ -59,7 +59,7 @@ function Products({ copy }: { copy: Dictionary }) {
     <section className="section products page-shell" id="products">
       <div className="section-heading split-heading"><div><p className="eyebrow">{copy.products.eyebrow}</p><h2>{copy.products.title}</h2></div><p>{copy.products.body}</p></div>
       <ProductGallery items={items} copy={{ ranges, filterAll, filtersLabel, showAll, showLess }} />
-      <div className="oem-banner"><div><span>OEM</span><div><h3>{copy.products.customTitle}</h3><p>{copy.products.customBody}</p></div></div><strong>{copy.products.minimum}</strong></div>
+      <div className="minimum-banner"><strong>{copy.products.minimum}</strong></div>
     </section>
   );
 }
@@ -67,7 +67,7 @@ function Products({ copy }: { copy: Dictionary }) {
 function Why({ copy }: { copy: Dictionary }) {
   return (
     <section className="section why" id="why"><div className="page-shell"><p className="eyebrow">{copy.why.eyebrow}</p><h2>{copy.why.title}</h2>
-      <div className="feature-grid">{copy.why.items.map((item, index) => <article key={item.title}><span>{String(index + 1).padStart(2, "0")}</span><h3>{item.title}</h3><p>{item.body}</p></article>)}</div>
+      <div className="feature-grid feature-grid-five">{copy.why.items.map((item, index) => <article key={item.title}><span>{String(index + 1).padStart(2, "0")}</span><h3>{item.title}</h3><p>{item.body}</p></article>)}</div>
     </div></section>
   );
 }
@@ -78,12 +78,6 @@ function Factory({ copy }: { copy: Dictionary }) {
       <div className="factory-image"><Image src="/images/factory/atelier-al-mumayyiz.webp" fill sizes="(max-width: 900px) 100vw, 50vw" alt={copy.factory.imageAlt} /></div>
       <div className="factory-copy"><p className="eyebrow">{copy.factory.eyebrow}</p><h2>{copy.factory.title}</h2><p>{copy.factory.body}</p><div className="factory-stats">{copy.factory.stats.map((stat) => <div key={stat.label}><strong>{stat.value}</strong><span>{stat.label}</span></div>)}</div></div>
     </div></section>
-  );
-}
-
-function Process({ copy }: { copy: Dictionary }) {
-  return (
-    <section className="section process page-shell" id="process"><h2>{copy.process.title}</h2><div className="process-grid">{copy.process.items.map((item, index) => <article key={item.title}><span>{index + 1}</span><div><h3>{item.title}</h3><p>{item.body}</p></div></article>)}</div></section>
   );
 }
 
@@ -110,5 +104,5 @@ export default async function HomePage({ params }: { params: Promise<{ lang: str
   const { lang } = await params;
   if (!isLocale(lang)) notFound();
   const copy = await getDictionary(lang);
-  return <><SiteHeader locale={lang} copy={copy} /><main><Hero copy={copy} /><section className="markets"><div className="page-shell"><p>{copy.markets.title}</p><div>{copy.markets.items.map((market) => <span key={market}>{market}</span>)}</div></div></section><Products copy={copy} /><Why copy={copy} /><Factory copy={copy} /><Process copy={copy} /><section className="seo-block"><div className="page-shell"><h2>{copy.seo.title}</h2><p>{copy.seo.body}</p></div></section><Contact locale={lang} copy={copy} /><Faq copy={copy} /></main><SiteFooter locale={lang} copy={copy} /></>;
+  return <><SiteHeader locale={lang} copy={copy} /><main><Hero copy={copy} /><section className="markets"><div className="page-shell"><p>{copy.markets.title}</p><div>{copy.markets.items.map((market) => <span key={market}>{market}</span>)}</div></div></section><Products copy={copy} /><Why copy={copy} /><Factory copy={copy} /><section className="seo-block"><div className="page-shell"><h2>{copy.seo.title}</h2><p>{copy.seo.body}</p></div></section><Contact locale={lang} copy={copy} /><Faq copy={copy} /></main><SiteFooter locale={lang} copy={copy} /></>;
 }

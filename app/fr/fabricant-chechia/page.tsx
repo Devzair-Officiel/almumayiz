@@ -9,7 +9,7 @@ const SITE_URL = getSiteUrl();
 const PAGE_PATH = "/fr/fabricant-chechia";
 const TITLE = "Fabricant chéchia pour professionnels | AL MUMAYIZ";
 const DESCRIPTION =
-  "AL MUMAYIZ accompagne les professionnels dans la fabrication et l'achat de chéchias en gros. Commande minimum 100 pièces, devis et personnalisation.";
+  "AL MUMAYIZ accompagne les professionnels dans la fabrication et l'achat de chéchias en gros. Commande minimum 100 pièces et devis.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Fabricant chéchia pour professionnels | AL MUMAYIZ",
     description:
-      "Fabrication de chéchias en gros pour boutiques, revendeurs, importateurs et distributeurs. Minimum 100 pièces, devis et personnalisation.",
+      "Fabrication de chéchias en gros pour boutiques, revendeurs, importateurs et distributeurs. Minimum 100 pièces et devis.",
     type: "website",
     url: `${SITE_URL}${PAGE_PATH}`,
     images: [{ url: `${SITE_URL}/images/brand/og-default.jpg`, alt: "Fabricant chéchia AL MUMAYIZ" }],
@@ -30,8 +30,6 @@ const reassurance = [
   "Fabricant et fournisseur B2B",
   "Commande minimum 100 pièces",
   "Production pensée pour les professionnels",
-  "Échantillon possible avant commande",
-  "Personnalisation selon quantité et faisabilité",
 ];
 
 const pros = [
@@ -51,18 +49,12 @@ const pros = [
     label: "Distributeurs",
     desc: "Vous gérez plusieurs points de vente et avez besoin d'un fournisseur fabricant capable de maintenir une qualité constante d'un lot à l'autre.",
   },
-  {
-    label: "Marque blanche / OEM",
-    desc: "Vous développez votre propre identité commerciale. AL MUMAYIZ étudie les projets OEM et marque blanche selon les quantités et la faisabilité.",
-  },
 ];
 
 const processSteps = [
   "Indiquez les modèles de chéchias souhaités, les coloris, les tailles et les quantités via le formulaire de devis.",
-  "Précisez vos options de personnalisation si vous en avez : couleur spécifique, broderie, étiquette ou emballage.",
   "Indiquez si nécessaire le contexte de revente ou la destination pour adapter le devis à votre projet.",
   "AL MUMAYIZ examine la demande et revient vers vous avec un devis professionnel, sans engagement de votre part.",
-  "Si vous le souhaitez, un échantillon peut être envisagé avant de valider une commande en volume.",
 ];
 
 const faqItems = [
@@ -72,23 +64,11 @@ const faqItems = [
   },
   {
     q: "AL MUMAYIZ vend-il aux particuliers ?",
-    a: "Non. AL MUMAYIZ est exclusivement orienté B2B. Nous travaillons avec des boutiques, revendeurs, importateurs, distributeurs et porteurs de projets OEM ou marque blanche.",
-  },
-  {
-    q: "Peut-on demander un échantillon avant une commande ?",
-    a: "Oui, un échantillon peut être envisagé pour contrôler le rendu, la matière, la taille, la couleur et les finitions avant de s'engager sur une commande en volume. Mentionnez votre besoin dans le formulaire de devis.",
-  },
-  {
-    q: "Peut-on personnaliser les chéchias ?",
-    a: "Certaines personnalisations peuvent être étudiées selon la quantité et la faisabilité : coloris spécifiques, broderie, étiquette à votre nom, emballage personnalisé ou fabrication en marque blanche OEM.",
+    a: "Non. AL MUMAYIZ est exclusivement orienté B2B. Nous travaillons avec des boutiques, revendeurs, importateurs et distributeurs.",
   },
   {
     q: "Quelle différence entre fabricant, grossiste et fournisseur de chéchias ?",
     a: "Un fabricant de chéchias produit directement en usine et maîtrise toute la chaîne : matière, tricotage, finition, conditionnement. Un grossiste peut être revendeur ou intermédiaire sans production propre. Un fournisseur désigne plus généralement toute entreprise qui approvisionne un professionnel. Chez AL MUMAYIZ, les trois rôles se rejoignent : nous sommes fabricant, fournisseur et grossiste B2B de chéchias.",
-  },
-  {
-    q: "Peut-on créer une chéchia en marque blanche ?",
-    a: "Les projets de marque blanche et OEM sont étudiés selon la quantité et la faisabilité. Si vous souhaitez commercialiser des chéchias sous votre propre identité, mentionnez-le dans votre formulaire de devis.",
   },
 ];
 
@@ -114,7 +94,7 @@ const jsonLd = [
     "@type": "Service",
     name: "Fabrication et fourniture de chéchias en gros",
     description:
-      "Service B2B de fabrication et de vente en gros de chéchias tricotées. Commande minimum 100 pièces. Devis sur demande. Accessible aux boutiques, revendeurs, importateurs, distributeurs et projets OEM.",
+      "Service B2B de fabrication et de vente en gros de chéchias tricotées. Commande minimum 100 pièces. Devis sur demande. Accessible aux boutiques, revendeurs, importateurs et distributeurs.",
     provider: { "@type": "Organization", name: "AL MUMAYIZ", url: SITE_URL },
     serviceType: "Fabrication en gros",
   },
@@ -191,7 +171,7 @@ export default async function FabricantChechiaPage() {
                 Cette page s'adresse aux professionnels qui souhaitent s'approvisionner auprès d'un fabricant
                 ou partenaire de production, et non acheter à l'unité. Travailler directement avec un fabricant
                 de chéchias signifie traiter à la source, sans intermédiaire : vous accédez à la production
-                elle-même, à ses contraintes réelles, à ses possibilités de personnalisation et à la régularité
+                elle-même, à ses contraintes réelles et à la régularité
                 que seul un fabricant peut garantir d'une commande à l'autre. AL MUMAYIZ produit les chéchias
                 dans son usine en Égypte. C'est ce positionnement fabricant — et non revendeur — qui nous
                 permet de vous offrir un suivi de qualité clair et constant.
@@ -206,9 +186,7 @@ export default async function FabricantChechiaPage() {
                 différence a des conséquences concrètes pour un professionnel qui commande en gros : la
                 cohérence de la gamme est mieux assurée, la régularité des lots est plus fiable, et les
                 échanges sur la qualité sont directs. Quand un détail ne correspond pas à vos attentes,
-                vous traitez avec l'équipe qui a fabriqué le produit. Cette proximité avec la production
-                facilite aussi les demandes de personnalisation — couleur, étiquette, emballage — selon
-                la quantité et la faisabilité, sans passer par des intermédiaires qui relaient sans décider.
+                vous traitez avec l'équipe qui a fabriqué le produit.
               </p>
             </div>
           </div>
@@ -225,7 +203,7 @@ export default async function FabricantChechiaPage() {
                 attendues, conditionnement si nécessaire. AL MUMAYIZ accompagne ses clients professionnels
                 dans cette phase de cadrage avant de préparer le devis. L'objectif est de vous proposer
                 une offre adaptée à votre projet réel, sans approximation. Que vous commandiez pour une
-                boutique, un réseau de revente ou un projet de marque propre, la production suit un cadre
+                boutique ou un réseau de revente, la production suit un cadre
                 défini en amont pour éviter les malentendus en cours de fabrication.
               </p>
             </div>
@@ -237,34 +215,17 @@ export default async function FabricantChechiaPage() {
                 qui veulent tester une gamme, constituer un stock de départ ou préparer un réassort sans
                 s'engager sur des volumes disproportionnés. Vous pouvez répartir les 100 pièces sur plusieurs
                 coloris ou modèles selon vos besoins, ce qui permet de diversifier votre offre dès la
-                première commande. Ce minimum s'applique également aux projets OEM ou marque blanche,
-                dans la mesure où la faisabilité est confirmée au préalable.
+                première commande.
               </p>
             </div>
 
             <div>
-              <h2>Qualité, régularité et échantillon avant commande</h2>
+              <h2>Qualité et régularité</h2>
               <p>
                 La régularité des lots est une priorité pour tout revendeur ou distributeur qui construit
                 une offre stable. Les chéchias que vous recevrez à la deuxième commande doivent être
                 identiques à celles de la première en termes de matière, de taille et de finition. C'est
-                ce que permet une fabrication maîtrisée de bout en bout. Avant de vous engager sur un
-                volume, vous pouvez demander un échantillon pour contrôler le rendu, la couleur, la taille
-                et les finitions. Cette étape est particulièrement utile lors d'une première collaboration
-                ou lorsque vous intégrez un nouveau modèle à votre gamme.
-              </p>
-            </div>
-
-            <div>
-              <h2>Personnalisation, OEM et marque blanche</h2>
-              <p>
-                Selon la quantité et la faisabilité, AL MUMAYIZ étudie les demandes de personnalisation :
-                coloris spécifiques, broderie, étiquetage à votre nom, emballage adapté à votre identité
-                ou fabrication en marque blanche. Les projets OEM permettent à des distributeurs ou des
-                marques de proposer la chéchia sous leur propre identité commerciale, sans avoir à gérer
-                la production eux-mêmes. Si vous avez un projet de ce type, mentionnez-le dans votre
-                demande de devis afin que nous puissions évaluer les possibilités selon votre volume et
-                vos contraintes.
+                ce que permet une fabrication maîtrisée de bout en bout.
               </p>
             </div>
           </div>
@@ -291,7 +252,7 @@ export default async function FabricantChechiaPage() {
           <div className="page-shell content-stack">
             <div>
               <h2>Comment demander un devis à un fabricant de chéchias ?</h2>
-              <p>Le processus est conçu pour être simple. Voici les cinq étapes :</p>
+              <p>Le processus est conçu pour être simple. Voici les trois étapes :</p>
               <div className="gc-process">
                 {processSteps.map((step, i) => (
                   <div key={i} className="gc-step">
@@ -337,7 +298,7 @@ export default async function FabricantChechiaPage() {
             <div className="cta-box">
               <h2>Vous cherchez un fabricant de chéchias pour votre projet ?</h2>
               <p>
-                Indiquez vos modèles, quantités et options souhaitées. AL MUMAYIZ vous accompagne dans
+                Indiquez vos modèles et quantités souhaités. AL MUMAYIZ vous accompagne dans
                 votre approvisionnement en chéchias en gros avec une commande minimum de 100 pièces et
                 un devis adapté à votre projet professionnel.
               </p>
