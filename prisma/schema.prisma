@@ -24,6 +24,7 @@ model QuoteRequest {
   phone     String?
   product   String?
   quantity  String
+  delivery  String?
   message   String?
   locale    String   @default("fr")
   ipHash    String?

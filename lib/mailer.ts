@@ -10,6 +10,7 @@ type QuoteEmail = {
   phone: string | null;
   product: string | null;
   quantity: string;
+  delivery: string | null;
   message: string | null;
   locale: string;
 };
@@ -53,6 +54,7 @@ export async function sendQuoteEmail(quote: QuoteEmail) {
     ["Téléphone / WhatsApp", display(quote.phone)],
     ["Produit(s)", display(quote.product)],
     ["Quantité", quote.quantity],
+    ["Livraison ou retrait", display(quote.delivery)],
     ["Langue du site", quote.locale.toUpperCase()],
   ];
 

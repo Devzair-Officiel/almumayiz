@@ -2,6 +2,7 @@
 
 import prisma from "@/lib/prisma";
 import { isLocale } from "@/lib/i18n";
+import fr from "@/lib/i18n/fr";
 import { sendQuoteEmail } from "@/lib/mailer";
 import { verifyTurnstile } from "@/lib/turnstile";
 import { consumeRateLimit } from "@/lib/rate-limit";
@@ -11,11 +12,17 @@ import { headers } from "next/headers";
 export type QuoteFormState = {
   status: "idle" | "success" | "error";
   message?: string;
-  errors?: Partial<Record<"name" | "email" | "product" | "quantity", string>>;
+  errors?: Partial<Record<"name" | "email" | "product" | "quantity" | "delivery", string>>;
 };
 
 const value = (formData: FormData, key: string, maxLength: number) =>
   String(formData.get(key) ?? "").trim().slice(0, maxLength);
+
+/** Renvoie le libellé français d'un choix de la liste, ou undefined si la valeur reçue n'en fait pas partie. */
+const choice = (formData: FormData, key: string, options: Record<string, string>) => {
+  const selected = value(formData, key, 40);
+  return Object.hasOwn(options, selected) ? options[selected] : undefined;
+};
 
 export async function createQuoteRequest(
   _previousState: QuoteFormState,
@@ -26,16 +33,18 @@ export async function createQuoteRequest(
 
   const name = value(formData, "name", 120);
   const email = value(formData, "email", 180).toLowerCase();
-  const product = value(formData, "product", 240);
-  const quantity = value(formData, "quantity", 80);
+  const product = choice(formData, "product", fr.form.productOptions);
+  const quantity = choice(formData, "quantity", fr.form.quantityOptions);
+  const delivery = choice(formData, "delivery", fr.form.deliveryOptions);
   const errors: QuoteFormState["errors"] = {};
 
   if (name.length < 2) errors.name = "required";
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) errors.email = "invalid";
   if (!product) errors.product = "required";
   if (!quantity) errors.quantity = "required";
+  if (!delivery) errors.delivery = "required";
 
-  if (Object.keys(errors).length) return { status: "error", errors };
+  if (!product || !quantity || !delivery || Object.keys(errors).length) return { status: "error", errors };
 
   const rawLocale = value(formData, "locale", 5);
   const locale = isLocale(rawLocale) ? rawLocale : "fr";
@@ -69,6 +78,7 @@ export async function createQuoteRequest(
         email,
         ipHash,
         quantity,
+        delivery,
         locale,
         company: value(formData, "company", 160) || null,
         country: value(formData, "country", 100) || null,

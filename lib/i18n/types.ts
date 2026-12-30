@@ -1,4 +1,5 @@
 import type { ProductRange, ProductSlug } from "../products";
+import type { QuoteDelivery, QuoteProduct, QuoteQuantity } from "../quote-options";
 
 export const locales = ["fr", "en", "ar"] as const;
 export type Locale = (typeof locales)[number];
@@ -42,9 +43,10 @@ export type Dictionary = {
   seo: { title: string; body: string };
   form: {
     title: string; body: string;
-    fields: { name: string; company: string; country: string; email: string; phone: string; product: string; quantity: string; message: string };
-    productOptions: Array<{ value: string; label: string }>;
-    quantityOptions: Array<{ value: string; label: string }>;
+    fields: { name: string; company: string; country: string; email: string; phone: string; product: string; quantity: string; delivery: string; message: string };
+    productOptions: Record<QuoteProduct, string>;
+    quantityOptions: Record<QuoteQuantity, string>;
+    deliveryOptions: Record<QuoteDelivery, string>;
     selectPlaceholder: string; privacyNotice: string; privacyLink: string;
     submit: string; pending: string; success: string; error: string; errorValidation: string; errorDatabase: string; errorEmail: string; errorCaptcha: string; errorRateLimit: string;
   };
