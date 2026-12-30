@@ -1,5 +1,4 @@
 import type { Dictionary } from "./types";
-import { sharedImages } from "./types";
 
 const fr: Dictionary = {
   localeName: "Français", direction: "ltr",
@@ -18,11 +17,31 @@ const fr: Dictionary = {
   markets: { title: "Nous livrons les professionnels du monde entier", items: ["France & Europe", "Maghreb", "Moyen-Orient & Golfe", "Afrique", "International"] },
   products: {
     eyebrow: "Notre gamme", title: "Chéchias tricotées, en gros", body: "Des modèles homme en maille de coton aux finitions brodées, disponibles en plusieurs coloris, tailles et quantités.", minimum: "Commande minimum : 100 pièces par modèle.",
-    items: [
-      { name: "Chéchia Beige", description: "Maille naturelle et bandeau crème délicat.", image: sharedImages[0] },
-      { name: "Chéchia Olive", description: "Maille ajourée et bandeau brodé en zigzag.", image: sharedImages[1] },
-      { name: "Chéchia Noire", description: "Coton noir et motif grec brodé.", image: sharedImages[2] },
-    ],
+    names: {
+      "chechia-bandeau-bleu-marine": "Bleu marine",
+      "chechia-crochet-beige": "Beige",
+      "chechia-bandeau-beige-noir": "Beige et noir",
+      "chechia-crochet-marine": "Marine",
+      "chechia-bandeau-bordeaux": "Bordeaux",
+      "chechia-crochet-noir": "Noir",
+      "chechia-bandeau-blanc": "Blanc",
+      "chechia-crochet-olive": "Olive",
+      "chechia-bandeau-olive-noir": "Olive et noir",
+      "chechia-crochet-taupe": "Taupe",
+      "chechia-bandeau-blanc-beige": "Blanc et beige",
+      "chechia-crochet-marron": "Marron",
+      "chechia-bandeau-gris-clair": "Gris clair",
+      "chechia-crochet-blanc": "Blanc",
+      "chechia-bandeau-anthracite": "Anthracite",
+      "chechia-bandeau-noir-uni": "Noir uni",
+      "chechia-bandeau-blanc-noir": "Blanc et noir",
+      "chechia-bandeau-ecru": "Écru",
+      "chechia-bandeau-olive-anthracite": "Olive et anthracite",
+      "chechia-bandeau-noir-brode": "Noir brodé",
+    },
+    ranges: { bandeau: "Avec bandeau", crochet: "Tout crochet" },
+    filterAll: "Tous", filtersLabel: "Filtrer les modèles", showAll: "Voir tous les modèles", showLess: "Réduire",
+    alts: { bandeau: "Chéchia homme à bandeau, coloris {name}", crochet: "Chéchia homme au crochet, coloris {name}" },
     customTitle: "Personnalisation OEM", customBody: "Vos coloris, vos étiquettes et vos emballages. Marque blanche disponible sur demande.",
   },
   why: {
@@ -37,7 +56,7 @@ const fr: Dictionary = {
     ],
   },
   factory: {
-    eyebrow: "Notre usine", title: "AL MUMAYIZ, fabriqué en Égypte", body: "Notre usine maîtrise toute la chaîne, du fil à la chéchia finie. Tricotage, broderie, contrôle qualité et conditionnement sont réunis sous un même toit.",
+    eyebrow: "Notre usine", title: "AL MUMAYIZ, fabriqué en Égypte", imageAlt: "Trois chéchias au crochet sur une table d'atelier", body: "Notre usine maîtrise toute la chaîne, du fil à la chéchia finie. Tricotage, broderie, contrôle qualité et conditionnement sont réunis sous un même toit.",
     stats: [{ value: "20K+", label: "pièces / mois" }, { value: "15+", label: "ans de savoir-faire" }, { value: "30+", label: "collaborateurs" }, { value: "10", label: "pays exportés" }],
   },
   process: { title: "De la demande à la livraison", items: [

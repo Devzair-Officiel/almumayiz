@@ -1,5 +1,4 @@
 import type { Dictionary } from "./types";
-import { sharedImages } from "./types";
 
 const en: Dictionary = {
   localeName: "English", direction: "ltr",
@@ -11,11 +10,31 @@ const en: Dictionary = {
   markets: { title: "We supply professionals worldwide", items: ["France & Europe", "Maghreb", "Middle East & Gulf", "Africa", "Worldwide"] },
   products: {
     eyebrow: "Our range", title: "Wholesale knitted chechia", body: "Men's cotton-knit styles with embroidered finishes, available in several colours, sizes and quantities.", minimum: "Minimum order: 100 pieces per style.",
-    items: [
-      { name: "Beige Chechia", description: "Natural knit with a delicate cream band.", image: sharedImages[0] },
-      { name: "Olive Chechia", description: "Openwork knit with an embroidered zigzag band.", image: sharedImages[1] },
-      { name: "Black Chechia", description: "Black cotton with an embroidered Greek motif.", image: sharedImages[2] },
-    ],
+    names: {
+      "chechia-bandeau-bleu-marine": "Navy blue",
+      "chechia-crochet-beige": "Beige",
+      "chechia-bandeau-beige-noir": "Beige and black",
+      "chechia-crochet-marine": "Navy",
+      "chechia-bandeau-bordeaux": "Burgundy",
+      "chechia-crochet-noir": "Black",
+      "chechia-bandeau-blanc": "White",
+      "chechia-crochet-olive": "Olive",
+      "chechia-bandeau-olive-noir": "Olive and black",
+      "chechia-crochet-taupe": "Taupe",
+      "chechia-bandeau-blanc-beige": "White and beige",
+      "chechia-crochet-marron": "Brown",
+      "chechia-bandeau-gris-clair": "Light grey",
+      "chechia-crochet-blanc": "White",
+      "chechia-bandeau-anthracite": "Anthracite",
+      "chechia-bandeau-noir-uni": "Solid black",
+      "chechia-bandeau-blanc-noir": "White and black",
+      "chechia-bandeau-ecru": "Ecru",
+      "chechia-bandeau-olive-anthracite": "Olive and anthracite",
+      "chechia-bandeau-noir-brode": "Embroidered black",
+    },
+    ranges: { bandeau: "With band", crochet: "Full crochet" },
+    filterAll: "All", filtersLabel: "Filter styles", showAll: "View all styles", showLess: "Show less",
+    alts: { bandeau: "Men's chechia with band, {name}", crochet: "Men's crochet chechia, {name}" },
     customTitle: "OEM customization", customBody: "Your colours, labels and packaging. White-label production available on request.",
   },
   why: {
@@ -30,7 +49,7 @@ const en: Dictionary = {
     ],
   },
   factory: {
-    eyebrow: "Our factory", title: "AL MUMAYIZ, made in Egypt", body: "Our factory controls the complete chain from yarn to finished chechia. Knitting, embroidery, quality control and packaging all happen under one roof.",
+    eyebrow: "Our factory", title: "AL MUMAYIZ, made in Egypt", imageAlt: "Three crocheted chechias on a workshop table", body: "Our factory controls the complete chain from yarn to finished chechia. Knitting, embroidery, quality control and packaging all happen under one roof.",
     stats: [{ value: "20K+", label: "pieces / month" }, { value: "15+", label: "years of expertise" }, { value: "30+", label: "team members" }, { value: "10", label: "export countries" }],
   },
   process: { title: "From enquiry to delivery", items: [
