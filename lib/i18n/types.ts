@@ -1,3 +1,5 @@
+import type { ProductRange, ProductSlug } from "../products";
+
 export const locales = ["fr", "en", "ar"] as const;
 export type Locale = (typeof locales)[number];
 
@@ -16,11 +18,14 @@ export type Dictionary = {
   markets: { title: string; items: string[] };
   products: {
     eyebrow: string; title: string; body: string; minimum: string;
-    items: Array<{ name: string; description: string; image: string }>;
+    names: Record<ProductSlug, string>;
+    ranges: Record<ProductRange, string>;
+    alts: Record<ProductRange, string>;
+    filterAll: string; filtersLabel: string; showAll: string; showLess: string;
     customTitle: string; customBody: string;
   };
   why: { eyebrow: string; title: string; items: Array<{ title: string; body: string }> };
-  factory: { eyebrow: string; title: string; body: string; stats: Array<{ value: string; label: string }> };
+  factory: { eyebrow: string; title: string; imageAlt: string; body: string; stats: Array<{ value: string; label: string }> };
   process: { title: string; items: Array<{ title: string; body: string }> };
   seo: { title: string; body: string };
   form: {
@@ -41,9 +46,3 @@ export type Dictionary = {
     ctaTitle: string; ctaSub: string;
   };
 };
-
-export const sharedImages = [
-  "/images/products/beige.webp",
-  "/images/products/olive.webp",
-  "/images/products/black.webp",
-];

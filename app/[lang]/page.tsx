@@ -4,9 +4,19 @@ import { notFound } from "next/navigation";
 import { SiteFooter, SiteHeader, WHATSAPP_DISPLAY, WHATSAPP_URL } from "@/components/site-shell";
 
 const QuoteForm = dynamic(() => import("@/components/quote-form").then((m) => ({ default: m.QuoteForm })));
+import { ProductGallery } from "@/components/product-gallery";
 import { getDictionary, isLocale, type Dictionary, type Locale } from "@/lib/i18n";
+import { getProductAlt, products, type ProductSlug } from "@/lib/products";
+
+const HERO_SLUGS: ProductSlug[] = [
+  "chechia-bandeau-beige-noir",
+  "chechia-bandeau-bleu-marine",
+  "chechia-bandeau-olive-anthracite",
+  "chechia-bandeau-blanc-noir",
+];
 
 function Hero({ copy }: { copy: Dictionary }) {
+  const heroProducts = HERO_SLUGS.map((slug) => products.find((product) => product.slug === slug)!);
   return (
     <section className="hero" id="top">
       <div className="hero-copy page-shell">
@@ -19,9 +29,21 @@ function Hero({ copy }: { copy: Dictionary }) {
             <a className="button button-outline" href={WHATSAPP_URL} target="_blank" rel="noreferrer">{copy.hero.whatsapp} ↗</a>
           </div>
         </div>
-        <div className="hero-art" aria-hidden="true">
+        <div className="hero-art">
           <span className="hero-orbit orbit-one" /><span className="hero-orbit orbit-two" />
-          <Image src="/images/brand/logo-full.webp" width={680} height={412} alt="" priority={true} sizes="(max-width: 780px) 90vw, 460px" />
+          <div className="hero-grid">
+            {heroProducts.map((product, index) => (
+              <Image
+                key={product.slug}
+                src={product.image}
+                width={1000}
+                height={1000}
+                alt={getProductAlt(product, copy.products)}
+                preload={index === 0}
+                sizes="(max-width: 488px) calc(50vw - 20px), (max-width: 780px) 224px, (max-width: 980px) calc(25vw - 21px), 224px"
+              />
+            ))}
+          </div>
           <span className="made-tag">MADE IN<br /><strong>EGYPT</strong></span>
         </div>
       </div>
@@ -31,18 +53,12 @@ function Hero({ copy }: { copy: Dictionary }) {
 }
 
 function Products({ copy }: { copy: Dictionary }) {
+  const { ranges, filterAll, filtersLabel, showAll, showLess, names } = copy.products;
+  const items = products.map((product) => ({ ...product, name: names[product.slug], alt: getProductAlt(product, copy.products) }));
   return (
     <section className="section products page-shell" id="products">
       <div className="section-heading split-heading"><div><p className="eyebrow">{copy.products.eyebrow}</p><h2>{copy.products.title}</h2></div><p>{copy.products.body}</p></div>
-      <div className="product-grid">
-        {copy.products.items.map((product, index) => (
-          <article className="product-card" key={product.name}>
-            <span className="product-number">0{index + 1}</span>
-            <div className="product-image"><Image src={product.image} width={300} height={320} alt={product.name} loading={index === 0 ? "eager" : "lazy"} sizes="(max-width: 780px) 100vw, (max-width: 1180px) 33vw, 380px" /></div>
-            <h3>{product.name}</h3><p>{product.description}</p>
-          </article>
-        ))}
-      </div>
+      <ProductGallery items={items} copy={{ ranges, filterAll, filtersLabel, showAll, showLess }} />
       <div className="oem-banner"><div><span>OEM</span><div><h3>{copy.products.customTitle}</h3><p>{copy.products.customBody}</p></div></div><strong>{copy.products.minimum}</strong></div>
     </section>
   );
@@ -59,7 +75,7 @@ function Why({ copy }: { copy: Dictionary }) {
 function Factory({ copy }: { copy: Dictionary }) {
   return (
     <section className="section factory" id="factory"><div className="page-shell factory-grid">
-      <div className="factory-image"><Image src="/images/factory/atelier-chechias.webp" fill sizes="(max-width: 900px) 100vw, 50vw" alt={copy.factory.title} /></div>
+      <div className="factory-image"><Image src="/images/factory/atelier-al-mumayyiz.webp" fill sizes="(max-width: 900px) 100vw, 50vw" alt={copy.factory.imageAlt} /></div>
       <div className="factory-copy"><p className="eyebrow">{copy.factory.eyebrow}</p><h2>{copy.factory.title}</h2><p>{copy.factory.body}</p><div className="factory-stats">{copy.factory.stats.map((stat) => <div key={stat.label}><strong>{stat.value}</strong><span>{stat.label}</span></div>)}</div></div>
     </div></section>
   );

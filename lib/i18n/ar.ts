@@ -1,5 +1,4 @@
 import type { Dictionary } from "./types";
-import { sharedImages } from "./types";
 
 const ar: Dictionary = {
   localeName: "العربية", direction: "rtl",
@@ -11,11 +10,31 @@ const ar: Dictionary = {
   markets: { title: "نزوّد المحترفين حول العالم", items: ["فرنسا وأوروبا", "المغرب العربي", "الشرق الأوسط والخليج", "أفريقيا", "دولياً"] },
   products: {
     eyebrow: "تشكيلتنا", title: "شاشيات محبوكة بالجملة", body: "موديلات رجالية من القطن المحبوك بلمسات مطرزة، متوفرة بعدة ألوان ومقاسات وكميات.", minimum: "الحد الأدنى للطلب: 100 قطعة لكل موديل.",
-    items: [
-      { name: "شاشية بيج", description: "حياكة طبيعية بشريط كريمي أنيق.", image: sharedImages[0] },
-      { name: "شاشية زيتية", description: "حياكة مفتوحة بشريط مطرز متعرج.", image: sharedImages[1] },
-      { name: "شاشية سوداء", description: "قطن أسود بزخرفة مطرزة.", image: sharedImages[2] },
-    ],
+    names: {
+      "chechia-bandeau-bleu-marine": "أزرق كحلي",
+      "chechia-crochet-beige": "بيج",
+      "chechia-bandeau-beige-noir": "بيج وأسود",
+      "chechia-crochet-marine": "كحلي",
+      "chechia-bandeau-bordeaux": "عنابي",
+      "chechia-crochet-noir": "أسود",
+      "chechia-bandeau-blanc": "أبيض",
+      "chechia-crochet-olive": "زيتي",
+      "chechia-bandeau-olive-noir": "زيتي وأسود",
+      "chechia-crochet-taupe": "بني رمادي",
+      "chechia-bandeau-blanc-beige": "أبيض وبيج",
+      "chechia-crochet-marron": "بني",
+      "chechia-bandeau-gris-clair": "رمادي فاتح",
+      "chechia-crochet-blanc": "أبيض",
+      "chechia-bandeau-anthracite": "رمادي داكن",
+      "chechia-bandeau-noir-uni": "أسود سادة",
+      "chechia-bandeau-blanc-noir": "أبيض وأسود",
+      "chechia-bandeau-ecru": "عاجي",
+      "chechia-bandeau-olive-anthracite": "زيتي ورمادي داكن",
+      "chechia-bandeau-noir-brode": "أسود مطرز",
+    },
+    ranges: { bandeau: "بشريط", crochet: "كروشيه بالكامل" },
+    filterAll: "الكل", filtersLabel: "تصفية الموديلات", showAll: "عرض كل الموديلات", showLess: "عرض أقل",
+    alts: { bandeau: "شاشية رجالية بشريط، لون {name}", crochet: "شاشية رجالية كروشيه، لون {name}" },
     customTitle: "تخصيص OEM", customBody: "ألوانك وملصقاتك وتغليفك، مع خدمة العلامة البيضاء عند الطلب.",
   },
   why: {
@@ -30,7 +49,7 @@ const ar: Dictionary = {
     ],
   },
   factory: {
-    eyebrow: "مصنعنا", title: "المميز، صناعة مصرية", body: "يسيطر مصنعنا على السلسلة كاملة من الخيط حتى الشاشية الجاهزة. تتم الحياكة والتطريز ومراقبة الجودة والتغليف تحت سقف واحد.",
+    eyebrow: "مصنعنا", title: "المميز، صناعة مصرية", imageAlt: "ثلاث شاشيات كروشيه على طاولة في ورشة", body: "يسيطر مصنعنا على السلسلة كاملة من الخيط حتى الشاشية الجاهزة. تتم الحياكة والتطريز ومراقبة الجودة والتغليف تحت سقف واحد.",
     stats: [{ value: "+20 ألف", label: "قطعة / شهرياً" }, { value: "+15", label: "عاماً من الخبرة" }, { value: "+30", label: "موظفاً" }, { value: "10", label: "دول للتصدير" }],
   },
   process: { title: "من الطلب إلى التسليم", items: [
