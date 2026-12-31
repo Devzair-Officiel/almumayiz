@@ -51,6 +51,12 @@ export type Dictionary = {
     submit: string; pending: string; success: string; error: string; errorValidation: string; errorDatabase: string; errorEmail: string; errorCaptcha: string; errorRateLimit: string;
   };
   faq: { title: string; items: Array<{ question: string; answer: string }> };
+  withdrawal: {
+    title: string; intro: string;
+    fields: { name: string; email: string; date: string; items: string };
+    submit: string; returns: string; success: string; error: string; privacy: string;
+    receiptTitle: string; receiptDate: string;
+  };
   footer: { tagline: string; rights: string; legal: string; privacy: string };
   about: {
     eyebrow: string; title: string; sub: string;

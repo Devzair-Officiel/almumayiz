@@ -103,6 +103,17 @@ const fr: Dictionary = {
     { question: "D'où partent les commandes ?", answer: "De notre stock en France ou en Égypte, selon la disponibilité et la destination." },
     { question: "Quels sont les délais de production ?", answer: "Ils varient selon le volume et sont confirmés avec le devis." },
   ] },
+  withdrawal: {
+    title: "Renoncer au contrat ici",
+    intro: "Particuliers : vous avez 14 jours à compter de la réception de votre commande pour y renoncer, sans donner de motif. Les achats professionnels ne sont pas concernés.",
+    fields: { name: "Nom et prénom", email: "E-mail (pour l'accusé de réception)", date: "Date de la commande ou de la réception", items: "Articles concernés" },
+    submit: "Confirmer la rétractation",
+    returns: "Renvoyez les articles au {address} au plus tard 14 jours après cette déclaration. Les frais de retour sont à votre charge. Nous vous remboursons, frais de livraison standard compris, dans les 14 jours suivant votre déclaration, par le même moyen de paiement. Nous pouvons attendre d'avoir reçu les articles ou la preuve de leur envoi.",
+    success: "Votre rétractation est envoyée. Un accusé de réception vous a été adressé par e-mail.",
+    error: "L'envoi a échoué. Écrivez-nous à {email} pour exercer votre droit.",
+    privacy: "Rétractation : votre nom, votre e-mail, la date et les articles servent à traiter votre demande et nous sont envoyés par e-mail.",
+    receiptTitle: "Accusé de réception de votre rétractation", receiptDate: "Date et heure de la déclaration",
+  },
   footer: { tagline: "Fabricant & grossiste de chéchias, basé en Égypte.", rights: "Tous droits réservés.", legal: "Mentions légales", privacy: "Confidentialité" },
   about: {
     eyebrow: "À propos d'AL-MUMAYYIZ", title: "Le spécialiste de la chéchia en gros",

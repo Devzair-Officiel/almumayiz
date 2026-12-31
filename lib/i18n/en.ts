@@ -96,6 +96,17 @@ const en: Dictionary = {
     { question: "Where are orders shipped from?", answer: "From our stock in France or in Egypt, depending on availability and destination." },
     { question: "What are your production lead times?", answer: "Lead times depend on volume and are confirmed with your quote." },
   ] },
+  withdrawal: {
+    title: "Withdraw from the contract here",
+    intro: "Private customers: you have 14 days from receiving your order to withdraw, without giving a reason. Business purchases are not covered.",
+    fields: { name: "Full name", email: "Email (for the acknowledgement)", date: "Order or delivery date", items: "Items concerned" },
+    submit: "Confirm withdrawal",
+    returns: "Send the items back to {address} no later than 14 days after this declaration. You pay the return costs. We refund you, including standard delivery costs, within 14 days of your declaration, using the same payment method. We may wait until we have received the items or proof of dispatch.",
+    success: "Your withdrawal has been sent. An acknowledgement has been emailed to you.",
+    error: "Sending failed. Write to {email} to exercise your right.",
+    privacy: "Withdrawal: your name, email, date and items are used to process your request and are sent to us by email.",
+    receiptTitle: "Acknowledgement of your withdrawal", receiptDate: "Date and time of the declaration",
+  },
   footer: { tagline: "Chechia manufacturer & wholesaler, based in Egypt.", rights: "All rights reserved.", legal: "Legal notice", privacy: "Privacy" },
   about: {
     eyebrow: "About AL-MUMAYYIZ", title: "The wholesale chechia specialist",
