@@ -1,4 +1,4 @@
-import type { ProductRange, ProductSlug } from "../products";
+import type { ProductSlug } from "../products";
 import type { QuoteDelivery, QuoteProduct, QuoteQuantity } from "../quote-options";
 
 export const locales = ["fr", "en", "ar"] as const;
@@ -23,9 +23,8 @@ export type Dictionary = {
   products: {
     eyebrow: string; title: string;
     names: Record<ProductSlug, string>;
-    ranges: Record<ProductRange, string>;
-    alts: Record<ProductRange, string>;
-    filterAll: string; filtersLabel: string; showAll: string; showLess: string;
+    alt: string;
+    showAll: string; showLess: string;
   };
   pricing: {
     eyebrow: string; title: string; zonesLabel: string; pieces: string;
