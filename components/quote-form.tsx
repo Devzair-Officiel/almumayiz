@@ -2,16 +2,12 @@
 
 import { useActionState, useEffect, useRef } from "react";
 import Link from "next/link";
-import Script from "next/script";
 import { createQuoteRequest, type QuoteFormState } from "@/app/actions";
+import { TurnstileWidget } from "@/components/turnstile-widget";
 import type { Dictionary, Locale } from "@/lib/i18n";
 import { quoteDeliveries, quoteProducts, quoteQuantities } from "@/lib/quote-options";
 
 const initialState: QuoteFormState = { status: "idle" };
-
-declare global {
-  interface Window { turnstile?: { reset: () => void } }
-}
 
 export function QuoteForm({ locale, copy, turnstileSiteKey }: { locale: Locale; copy: Dictionary["form"]; turnstileSiteKey: string }) {
   const [state, formAction, pending] = useActionState(createQuoteRequest, initialState);
@@ -19,7 +15,6 @@ export function QuoteForm({ locale, copy, turnstileSiteKey }: { locale: Locale; 
 
   useEffect(() => {
     if (state.status === "success") formRef.current?.reset();
-    if (state.status === "error") window.turnstile?.reset();
   }, [state.status]);
 
   const field = (name: keyof typeof copy.fields, type = "text") => (
@@ -61,10 +56,7 @@ export function QuoteForm({ locale, copy, turnstileSiteKey }: { locale: Locale; 
         <span>{copy.fields.message}</span>
         <textarea name="message" rows={5} maxLength={3000} />
       </label>
-      <Script src="https://challenges.cloudflare.com/turnstile/v0/api.js" strategy="afterInteractive" />
-      <div className="turnstile-wrap">
-        <div className="cf-turnstile" data-sitekey={turnstileSiteKey} data-theme="light" data-size="flexible" data-language={locale} />
-      </div>
+      <TurnstileWidget siteKey={turnstileSiteKey} locale={locale} result={state} />
       <p className="privacy-notice">{copy.privacyNotice} <Link href={`/${locale}/confidentialite`}>{copy.privacyLink}</Link>.</p>
       <button className="button button-primary submit-button" type="submit" disabled={pending}>
         {pending ? copy.pending : copy.submit}

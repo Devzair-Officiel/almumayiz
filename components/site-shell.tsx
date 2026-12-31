@@ -81,6 +81,7 @@ export function SiteFooter({ locale, copy }: ShellProps) {
             <div className="footer-links">
               <Link href={`/${locale}/mentions-legales`}>{copy.footer.legal}</Link>
               <Link href={`/${locale}/confidentialite`}>{copy.footer.privacy}</Link>
+              <Link href={`/${locale}/retractation`}>{copy.withdrawal.title}</Link>
             </div>
             <LanguageLinks locale={locale} />
           </div>
