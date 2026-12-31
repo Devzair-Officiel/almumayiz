@@ -80,13 +80,12 @@ function Markets({ copy }: { copy: Dictionary }) {
 }
 
 function Products({ copy }: { copy: Dictionary }) {
-  const { ranges, filterAll, filtersLabel, showAll, showLess, names } = copy.products;
+  const { showAll, showLess, names } = copy.products;
   const items = products.map((product) => ({ ...product, name: names[product.slug], alt: getProductAlt(product, copy.products) }));
   return (
     <section className="section page-shell" id="collection">
-      <ProductGallery items={items} copy={{ ranges, filterAll, filtersLabel, showAll, showLess }}>
-        <div><p className="eyebrow">{copy.products.eyebrow}</p><h2>{copy.products.title}</h2></div>
-      </ProductGallery>
+      <div className="gallery-head"><p className="eyebrow">{copy.products.eyebrow}</p><h2>{copy.products.title}</h2></div>
+      <ProductGallery items={items} copy={{ showAll, showLess }} />
     </section>
   );
 }

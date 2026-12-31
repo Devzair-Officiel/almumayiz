@@ -74,7 +74,7 @@ const faqItems = [
   },
   {
     q: "Quelle différence entre chéchia, chechia, chachia et chachiya ?",
-    a: "Ces quatre orthographes désignent la même coiffe : une calotte sans bord, portée sur le sommet de la tête. Sa forme varie selon les traditions. Nos modèles sont arrondis, tricotés au crochet, avec ou sans bandeau. Nous écrivons « chéchia ».",
+    a: "Ces quatre orthographes désignent la même coiffe : une calotte sans bord, portée sur le sommet de la tête. Sa forme varie selon les traditions. Nos modèles sont arrondis, tricotés au crochet, avec bandeau. Nous écrivons « chéchia ».",
   },
 ];
 
